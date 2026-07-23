@@ -1,0 +1,137 @@
+# docker-compose.yml — RegistroConecta
+#
+# Levanta todos los microservicios:
+#   docker compose up --build          # desarrollo (carga override automáticamente)
+#   docker compose -f docker-compose.yml up --build  # producción (sin override)
+#
+# Servicios:
+#   ms-gateway     :8000  API Gateway
+#   ms-ingesta     :8001  Ingesta de PDFs
+#   ms-consulta    :8002  Consulta RAG
+#   ms-metadatos   :8003  Metadatos (pendiente de crear)
+#   ms-estudiantes :3000  Node.js / Express / MongoDB
+#   mongodb        :27017 Base de datos estudiantes
+
+name: registroconecta
+
+services:
+
+  # ── API Gateway ────────────────────────────────────────────────────────────
+  ms-gateway:
+    build: ./ms-gateway            # contexto propio: solo necesita main.py
+    ports:
+      - "8000:8000"
+    environment:
+      MS_INGESTA_URL:   http://ms-ingesta:8001
+      MS_CONSULTA_URL:  http://ms-consulta:8002
+      MS_METADATOS_URL: http://ms-metadatos:8003
+    depends_on:
+      - ms-ingesta
+      - ms-consulta
+      - ms-metadatos
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  # ── MS1 — Ingesta de documentos ────────────────────────────────────────────
+  # context: raíz del proyecto → accede a requirements.txt, src/ y config.py
+  ms-ingesta:
+    build:
+      context: .
+      dockerfile: ms-ingesta/Dockerfile
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
+    env_file: .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8001/ingest/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+  # ── MS2 — Consulta RAG ─────────────────────────────────────────────────────
+  ms-consulta:
+    build:
+      context: .
+      dockerfile: ms-consulta/Dockerfile
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
+    env_file: .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8002/query/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s    # sentence-transformers tarda ~30-50 s en carga en frío
+
+  # ── MS3 — Metadatos (pendiente de crear) ───────────────────────────────────
+  ms-metadatos:
+    build:
+      context: .
+      dockerfile: ms-metadatos/Dockerfile
+    ports:
+      - "8003:8003"
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
+    env_file: .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8003/metadata/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+  # ── MS-Estudiantes — Node.js / Express ─────────────────────────────────────
+  ms-estudiantes:
+    build: ./student-api
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      MONGODB_URI: mongodb://mongodb:27017/estudiantes
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── MongoDB ────────────────────────────────────────────────────────────────
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+# ── Volúmenes persistentes ─────────────────────────────────────────────────
+volumes:
+  mongo_data:
+
+# ── Red interna compartida ─────────────────────────────────────────────────
+networks:
+  default:
+    name: registroconecta-network

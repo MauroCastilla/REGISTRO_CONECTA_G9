@@ -1,0 +1,41 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos internos de un entorno virtual
+bin/
+include/
+lib/
+lib64/
+pip_temp/
+share/
+pyvenv.cfg
+
+# Variables de entorno y credenciales
+.env
+
+# Python bytecode
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de log
+*.log
+app.log
+
+# Base de datos vectorial Chroma DB
+data/chroma_db/
+chroma_db/
+
+# Node.js
+node_modules/
+
+# Archivos temporales
+*.tmp
+*.temp

@@ -1,0 +1,1781 @@
+2026-07-22 12:03:59,141 - __main__ - INFO - 🚀 Iniciando RegistroConecta...
+2026-07-22 12:03:59,142 - __main__ - INFO - 📁 Directorio PDFs: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 12:03:59,142 - __main__ - INFO - 📁 Directorio ChromaDB: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\chroma_db
+2026-07-22 12:03:59,142 - __main__ - INFO - 📁 Directorio Logs: ./logs
+2026-07-22 12:03:59,144 - __main__ - INFO - 📁 Directorio Data: ./data
+2026-07-22 12:03:59,144 - __main__ - INFO - 🔄 Inicializando RAGSystem...
+2026-07-22 12:03:59,180 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-07-22 12:03:59,306 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2026-07-22 12:03:59,306 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2026-07-22 12:04:01,948 - src.embedding_service - INFO - ✅ EmbeddingService inicializado (Singleton)
+2026-07-22 12:04:01,951 - src.chroma_manager - INFO - ✅ ChromaDB inicializado correctamente
+2026-07-22 12:04:01,965 - src.deepseek_client - INFO - ✅ DeepSeekClient inicializado - Modelo: deepseek-chat
+2026-07-22 12:04:01,966 - src.rag_system - INFO - 🚀 RAGSystem inicializado - Modo: balanced
+2026-07-22 12:04:01,966 - __main__ - INFO - ✅ RAGSystem inicializado correctamente
+2026-07-22 12:04:02,009 - __main__ - INFO - 📭 ChromaDB vacío, procesando PDFs existentes...
+2026-07-22 12:04:02,010 - __main__ - INFO - 📚 Encontrados 2 PDFs para procesamiento inicial
+2026-07-22 12:04:02,010 - src.rag_system - INFO - Iniciando procesamiento de 2 PDFs
+2026-07-22 12:04:02,012 - src.pdf_processor - INFO - 📄 Procesando ACUERDOS PLENARIOS FINAL hasta la 305.pdf con estrategia 'adaptive'
+2026-07-22 12:04:02,262 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 1 pies de página
+2026-07-22 12:04:02,265 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 2
+2026-07-22 12:04:02,265 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:02,333 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,334 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 3
+2026-07-22 12:04:02,334 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,498 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,499 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 4
+2026-07-22 12:04:02,499 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,576 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,576 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 5
+2026-07-22 12:04:02,577 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,649 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,649 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 6
+2026-07-22 12:04:02,650 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,723 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,723 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 7
+2026-07-22 12:04:02,724 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,802 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,802 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 8
+2026-07-22 12:04:02,803 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:02,980 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:02,981 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 9
+2026-07-22 12:04:02,981 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,055 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,057 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 10
+2026-07-22 12:04:03,058 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,139 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,141 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 11
+2026-07-22 12:04:03,141 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,219 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,220 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 12
+2026-07-22 12:04:03,221 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,299 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,302 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 13
+2026-07-22 12:04:03,302 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,379 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,380 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 14
+2026-07-22 12:04:03,381 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,455 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,456 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 15
+2026-07-22 12:04:03,458 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:03,645 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,646 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 16
+2026-07-22 12:04:03,648 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,724 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,725 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 17
+2026-07-22 12:04:03,726 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:03,798 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,800 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 18
+2026-07-22 12:04:03,800 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,875 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,877 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 19
+2026-07-22 12:04:03,878 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:03,951 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:03,952 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 20
+2026-07-22 12:04:03,953 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:04,027 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,028 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 21
+2026-07-22 12:04:04,029 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:04,078 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,082 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 22
+2026-07-22 12:04:04,082 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:04,120 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 1 pies de página
+2026-07-22 12:04:04,120 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 23
+2026-07-22 12:04:04,122 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:04,180 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,181 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 24
+2026-07-22 12:04:04,182 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:04,374 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,374 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 25
+2026-07-22 12:04:04,375 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:04,431 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,432 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 26
+2026-07-22 12:04:04,432 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:04,479 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,483 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 27
+2026-07-22 12:04:04,483 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:04,542 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,542 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 28
+2026-07-22 12:04:04,542 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:04,597 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,600 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 29
+2026-07-22 12:04:04,603 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:04,649 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,650 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 30
+2026-07-22 12:04:04,650 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:04,707 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,707 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 31
+2026-07-22 12:04:04,708 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:04,747 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,748 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 32
+2026-07-22 12:04:04,748 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:04,795 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,796 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 33
+2026-07-22 12:04:04,797 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:04,848 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,850 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 34
+2026-07-22 12:04:04,851 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:04,901 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,901 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 35
+2026-07-22 12:04:04,902 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:04,958 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:04,959 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 36
+2026-07-22 12:04:04,959 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:05,007 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,008 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 37
+2026-07-22 12:04:05,008 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,057 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,057 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 38
+2026-07-22 12:04:05,058 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,101 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,101 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 39
+2026-07-22 12:04:05,101 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,155 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,155 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 40
+2026-07-22 12:04:05,156 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,207 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,207 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 41
+2026-07-22 12:04:05,207 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,396 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,397 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 42
+2026-07-22 12:04:05,398 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,462 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,465 - src.text_processor - INFO - 📊 Párrafos detectados: 4 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 43
+2026-07-22 12:04:05,466 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,528 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,529 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 44
+2026-07-22 12:04:05,529 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,580 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,581 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 45
+2026-07-22 12:04:05,581 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,639 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,640 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 46
+2026-07-22 12:04:05,640 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:05,689 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,690 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 47
+2026-07-22 12:04:05,691 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:05,743 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,743 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 48
+2026-07-22 12:04:05,744 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:05,794 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,794 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 49
+2026-07-22 12:04:05,796 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,849 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,850 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 50
+2026-07-22 12:04:05,850 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:05,910 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,910 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 51
+2026-07-22 12:04:05,911 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:05,960 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:05,964 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 52
+2026-07-22 12:04:05,965 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:06,021 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,022 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 53
+2026-07-22 12:04:06,022 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,069 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,071 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 54
+2026-07-22 12:04:06,071 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,128 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,129 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 55
+2026-07-22 12:04:06,129 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,186 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,187 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 56
+2026-07-22 12:04:06,187 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,239 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,239 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 57
+2026-07-22 12:04:06,240 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,311 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,312 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 58
+2026-07-22 12:04:06,312 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:06,523 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,527 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 59
+2026-07-22 12:04:06,531 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:06,597 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,601 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 60
+2026-07-22 12:04:06,603 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,650 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,650 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 61
+2026-07-22 12:04:06,651 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,709 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,711 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 62
+2026-07-22 12:04:06,711 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,768 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,769 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 63
+2026-07-22 12:04:06,771 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,820 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,820 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 64
+2026-07-22 12:04:06,821 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:06,869 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,869 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 65
+2026-07-22 12:04:06,869 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:06,922 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,922 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 66
+2026-07-22 12:04:06,923 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:06,977 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:06,977 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 67
+2026-07-22 12:04:06,978 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,032 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,032 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 68
+2026-07-22 12:04:07,033 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,078 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,079 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 69
+2026-07-22 12:04:07,079 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:07,127 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,127 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 70
+2026-07-22 12:04:07,127 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:07,168 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,168 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 71
+2026-07-22 12:04:07,169 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:07,227 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,229 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 72
+2026-07-22 12:04:07,230 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,278 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,278 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 73
+2026-07-22 12:04:07,279 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,331 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,331 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 74
+2026-07-22 12:04:07,331 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,393 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,394 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 75
+2026-07-22 12:04:07,394 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:07,445 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,446 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 76
+2026-07-22 12:04:07,446 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,493 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,494 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 77
+2026-07-22 12:04:07,494 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:07,541 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,542 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 78
+2026-07-22 12:04:07,542 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:07,596 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,597 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 79
+2026-07-22 12:04:07,597 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,640 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,641 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 80
+2026-07-22 12:04:07,641 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:07,682 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,684 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 81
+2026-07-22 12:04:07,684 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:07,917 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,917 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 82
+2026-07-22 12:04:07,918 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:07,965 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:07,966 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 83
+2026-07-22 12:04:07,966 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,011 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,011 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 84
+2026-07-22 12:04:08,011 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,057 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,058 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 85
+2026-07-22 12:04:08,058 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,102 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,102 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 86
+2026-07-22 12:04:08,104 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:08,160 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,161 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 87
+2026-07-22 12:04:08,162 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,213 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,214 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 88
+2026-07-22 12:04:08,215 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,262 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,262 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 89
+2026-07-22 12:04:08,263 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,309 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,309 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 90
+2026-07-22 12:04:08,310 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,356 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,357 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 91
+2026-07-22 12:04:08,357 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,406 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,407 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 92
+2026-07-22 12:04:08,407 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,457 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,457 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 93
+2026-07-22 12:04:08,458 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,512 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,513 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 94
+2026-07-22 12:04:08,513 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,560 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,561 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 95
+2026-07-22 12:04:08,561 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,612 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,613 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 96
+2026-07-22 12:04:08,613 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,664 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,664 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 97
+2026-07-22 12:04:08,664 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,710 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,711 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 98
+2026-07-22 12:04:08,711 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:08,752 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,752 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 99
+2026-07-22 12:04:08,754 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:08,759 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 12:04:08,759 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 100
+2026-07-22 12:04:08,759 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:08,761 - src.pdf_processor - INFO - ✅ ACUERDOS PLENARIOS FINAL hasta la 305.pdf: 411 chunks creados usando pdfplumber_primary
+2026-07-22 12:04:08,762 - src.pdf_processor - INFO - 📄 Procesando PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf con estrategia 'adaptive'
+2026-07-22 12:04:08,990 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:08,990 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 1
+2026-07-22 12:04:08,991 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:08,994 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:08,995 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 2
+2026-07-22 12:04:08,995 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:09,059 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,061 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 3
+2026-07-22 12:04:09,061 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:09,129 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,130 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 4
+2026-07-22 12:04:09,130 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:09,622 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,623 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 5
+2026-07-22 12:04:09,624 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:09,693 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,693 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 6
+2026-07-22 12:04:09,694 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:09,761 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,762 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 7
+2026-07-22 12:04:09,763 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:09,833 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,833 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 8
+2026-07-22 12:04:09,834 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:09,901 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,904 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 9
+2026-07-22 12:04:09,906 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:09,975 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:09,977 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 10
+2026-07-22 12:04:09,979 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,154 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,155 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 11
+2026-07-22 12:04:10,155 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,227 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,228 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 12
+2026-07-22 12:04:10,228 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,301 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,301 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 13
+2026-07-22 12:04:10,303 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,373 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,374 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 14
+2026-07-22 12:04:10,376 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,448 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,452 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 15
+2026-07-22 12:04:10,453 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:10,528 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,530 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 16
+2026-07-22 12:04:10,532 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:10,724 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,726 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 17
+2026-07-22 12:04:10,728 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:10,797 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,797 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 18
+2026-07-22 12:04:10,798 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:10,861 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,862 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 19
+2026-07-22 12:04:10,863 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:10,928 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,930 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 20
+2026-07-22 12:04:10,931 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:10,986 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:10,987 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 21
+2026-07-22 12:04:10,987 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:11,077 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,078 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 22
+2026-07-22 12:04:11,081 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:11,175 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,176 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 23
+2026-07-22 12:04:11,176 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 12:04:11,225 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,233 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 24
+2026-07-22 12:04:11,237 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 12:04:11,278 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,280 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 25
+2026-07-22 12:04:11,280 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,319 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,319 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 26
+2026-07-22 12:04:11,321 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,373 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,374 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 27
+2026-07-22 12:04:11,374 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,417 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,417 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 28
+2026-07-22 12:04:11,418 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,601 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,604 - src.text_processor - INFO - 📊 Párrafos detectados: 4 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 29
+2026-07-22 12:04:11,604 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,646 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,649 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 30
+2026-07-22 12:04:11,650 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,702 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,704 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 31
+2026-07-22 12:04:11,705 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:11,743 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,743 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 32
+2026-07-22 12:04:11,743 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,782 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,784 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 33
+2026-07-22 12:04:11,784 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,822 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,823 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 34
+2026-07-22 12:04:11,823 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,874 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,875 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 35
+2026-07-22 12:04:11,875 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,911 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,913 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 36
+2026-07-22 12:04:11,913 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:11,966 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:11,967 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 37
+2026-07-22 12:04:11,967 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,013 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,014 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 38
+2026-07-22 12:04:12,014 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,057 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,059 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 39
+2026-07-22 12:04:12,059 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,100 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,102 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 40
+2026-07-22 12:04:12,103 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,145 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,146 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 41
+2026-07-22 12:04:12,146 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,184 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,185 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 42
+2026-07-22 12:04:12,185 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:12,227 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,228 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 43
+2026-07-22 12:04:12,230 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,269 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,269 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 44
+2026-07-22 12:04:12,270 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,316 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,316 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 45
+2026-07-22 12:04:12,317 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,361 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,362 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 46
+2026-07-22 12:04:12,362 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,569 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,569 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 47
+2026-07-22 12:04:12,570 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,618 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,619 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 48
+2026-07-22 12:04:12,619 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,661 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,662 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 49
+2026-07-22 12:04:12,662 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,704 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,705 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 50
+2026-07-22 12:04:12,705 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,747 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,747 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 51
+2026-07-22 12:04:12,748 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,791 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,792 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 52
+2026-07-22 12:04:12,792 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,824 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,825 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 53
+2026-07-22 12:04:12,825 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:12,859 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,860 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 54
+2026-07-22 12:04:12,860 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:12,908 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,909 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 55
+2026-07-22 12:04:12,910 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:12,950 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,951 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 56
+2026-07-22 12:04:12,951 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:12,993 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:12,993 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 57
+2026-07-22 12:04:12,994 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,033 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,033 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 58
+2026-07-22 12:04:13,034 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,077 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,078 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 59
+2026-07-22 12:04:13,078 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,125 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,125 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 60
+2026-07-22 12:04:13,126 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:13,160 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:13,160 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 61
+2026-07-22 12:04:13,162 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,199 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,200 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 62
+2026-07-22 12:04:13,201 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,245 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,245 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 63
+2026-07-22 12:04:13,246 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:13,278 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,280 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 64
+2026-07-22 12:04:13,280 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,318 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,318 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 65
+2026-07-22 12:04:13,319 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,362 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,368 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 66
+2026-07-22 12:04:13,368 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:13,415 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,416 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 67
+2026-07-22 12:04:13,417 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:13,454 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,455 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 68
+2026-07-22 12:04:13,455 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:13,488 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:13,488 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 69
+2026-07-22 12:04:13,489 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,693 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:13,694 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 70
+2026-07-22 12:04:13,694 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:13,730 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,731 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 71
+2026-07-22 12:04:13,731 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,770 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,771 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 72
+2026-07-22 12:04:13,771 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,807 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:13,808 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 73
+2026-07-22 12:04:13,808 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,839 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:13,839 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 74
+2026-07-22 12:04:13,840 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,875 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,876 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 75
+2026-07-22 12:04:13,879 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,913 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,914 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 76
+2026-07-22 12:04:13,915 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,950 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,952 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 77
+2026-07-22 12:04:13,953 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:13,990 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:13,990 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 78
+2026-07-22 12:04:13,991 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,024 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,025 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 79
+2026-07-22 12:04:14,025 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,065 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,066 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 80
+2026-07-22 12:04:14,066 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:14,100 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,101 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 81
+2026-07-22 12:04:14,101 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,141 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,141 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 82
+2026-07-22 12:04:14,142 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:14,172 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,173 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 83
+2026-07-22 12:04:14,173 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,211 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,213 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 84
+2026-07-22 12:04:14,213 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,252 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,253 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 85
+2026-07-22 12:04:14,253 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,287 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,287 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 86
+2026-07-22 12:04:14,288 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,319 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,319 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 87
+2026-07-22 12:04:14,319 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,357 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,357 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 88
+2026-07-22 12:04:14,358 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,386 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:14,387 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 89
+2026-07-22 12:04:14,387 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,428 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,428 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 90
+2026-07-22 12:04:14,429 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:14,460 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:14,461 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 91
+2026-07-22 12:04:14,461 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,498 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,499 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 92
+2026-07-22 12:04:14,500 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:14,537 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,538 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 93
+2026-07-22 12:04:14,538 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,580 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,581 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 94
+2026-07-22 12:04:14,581 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:14,617 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:14,617 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 95
+2026-07-22 12:04:14,617 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,650 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,650 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 96
+2026-07-22 12:04:14,651 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,683 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:14,683 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 97
+2026-07-22 12:04:14,683 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,727 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,728 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 98
+2026-07-22 12:04:14,729 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:14,773 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:14,773 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 99
+2026-07-22 12:04:14,773 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:14,999 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 12:04:14,999 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 100
+2026-07-22 12:04:15,000 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,041 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,042 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 101
+2026-07-22 12:04:15,043 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,083 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,083 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 102
+2026-07-22 12:04:15,083 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,117 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,117 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 103
+2026-07-22 12:04:15,118 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:15,165 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,166 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 104
+2026-07-22 12:04:15,166 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,199 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,199 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 105
+2026-07-22 12:04:15,200 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:15,249 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,251 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 106
+2026-07-22 12:04:15,252 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,296 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,297 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 107
+2026-07-22 12:04:15,298 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:15,349 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,350 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 108
+2026-07-22 12:04:15,350 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,399 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,399 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 109
+2026-07-22 12:04:15,401 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,453 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,454 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 110
+2026-07-22 12:04:15,454 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:15,504 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,505 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 111
+2026-07-22 12:04:15,505 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 12:04:15,544 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,545 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 112
+2026-07-22 12:04:15,545 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,578 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,579 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 113
+2026-07-22 12:04:15,581 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:15,618 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,618 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 114
+2026-07-22 12:04:15,619 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,655 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,656 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 115
+2026-07-22 12:04:15,656 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,691 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,692 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 116
+2026-07-22 12:04:15,692 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,732 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,732 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 117
+2026-07-22 12:04:15,733 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,768 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,768 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 118
+2026-07-22 12:04:15,768 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,803 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,803 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 119
+2026-07-22 12:04:15,805 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,844 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,845 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 120
+2026-07-22 12:04:15,846 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,888 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,889 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 121
+2026-07-22 12:04:15,889 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:15,930 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,931 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 122
+2026-07-22 12:04:15,931 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:15,969 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:15,970 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 123
+2026-07-22 12:04:15,971 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,002 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,003 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 124
+2026-07-22 12:04:16,003 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:16,045 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,046 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 125
+2026-07-22 12:04:16,046 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:16,082 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,083 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 126
+2026-07-22 12:04:16,085 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:16,123 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,124 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 127
+2026-07-22 12:04:16,124 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,170 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,171 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 128
+2026-07-22 12:04:16,171 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:16,213 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,214 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 129
+2026-07-22 12:04:16,215 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,489 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,490 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 130
+2026-07-22 12:04:16,490 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 12:04:16,523 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,524 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 131
+2026-07-22 12:04:16,524 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 12:04:16,568 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,568 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 132
+2026-07-22 12:04:16,569 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,607 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,607 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 133
+2026-07-22 12:04:16,607 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,649 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,651 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 134
+2026-07-22 12:04:16,652 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,686 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,687 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 135
+2026-07-22 12:04:16,687 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,727 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 12:04:16,728 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 136
+2026-07-22 12:04:16,728 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 12:04:16,730 - src.pdf_processor - INFO - ✅ PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf: 504 chunks creados usando pdfplumber_primary
+2026-07-22 12:04:16,731 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:17,576 - httpx - INFO - HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-07-22 12:04:22,490 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:22,490 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:23,254 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:23,254 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:23,981 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:23,984 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:24,674 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:24,676 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:25,359 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:25,360 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:26,045 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:26,045 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:26,728 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:26,729 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:27,461 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:27,461 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:28,188 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:28,188 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:29,108 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:29,109 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:30,880 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:30,880 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:32,643 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:32,643 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:34,256 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:34,258 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:36,021 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:36,022 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:37,810 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:37,810 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:39,697 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:39,698 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:41,486 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:41,487 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 12:04:43,367 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 12:04:43,367 - src.chroma_manager - INFO - 📦 Almacenando 4 documentos únicos de 4 originales
+2026-07-22 12:04:43,826 - src.chroma_manager - INFO - ✅ 4 documentos almacenados en ChromaDB
+2026-07-22 12:04:43,826 - src.rag_system - ERROR - Error en procesamiento masivo: 'RAGSystem' object has no attribute '_register_processing_results'
+2026-07-22 12:04:43,827 - __main__ - WARNING - ⚠️ Procesamiento inicial con errores: Error en procesamiento: 'RAGSystem' object has no attribute '_register_processing_results'
+2026-07-22 12:04:43,827 - __main__ - INFO - 🎯 Aplicación inicializada correctamente
+2026-07-22 12:04:43,828 - __main__ - INFO - 🚀 Servidor listo en http://0.0.0.0:5000
+2026-07-22 12:04:43,828 - __main__ - INFO - 🔧 Modo debug: True
+2026-07-22 12:04:43,828 - __main__ - INFO - 📊 Sistema inicializado: True
+2026-07-22 12:04:43,828 - __main__ - INFO - 📁 PDFs en: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 12:04:43,874 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.18.55:5000
+2026-07-22 12:04:43,875 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-22 12:04:43,879 - werkzeug - INFO -  * Restarting with stat
+2026-07-22 12:04:51,119 - __main__ - INFO - 🚀 Iniciando RegistroConecta...
+2026-07-22 12:04:51,119 - __main__ - INFO - 📁 Directorio PDFs: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 12:04:51,119 - __main__ - INFO - 📁 Directorio ChromaDB: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\chroma_db
+2026-07-22 12:04:51,119 - __main__ - INFO - 📁 Directorio Logs: ./logs
+2026-07-22 12:04:51,120 - __main__ - INFO - 📁 Directorio Data: ./data
+2026-07-22 12:04:51,120 - __main__ - INFO - 🔄 Inicializando RAGSystem...
+2026-07-22 12:04:51,139 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-07-22 12:04:51,248 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2026-07-22 12:04:51,249 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2026-07-22 12:04:53,730 - src.embedding_service - INFO - ✅ EmbeddingService inicializado (Singleton)
+2026-07-22 12:04:53,730 - src.chroma_manager - INFO - ✅ ChromaDB inicializado correctamente
+2026-07-22 12:04:53,732 - src.deepseek_client - INFO - ✅ DeepSeekClient inicializado - Modelo: deepseek-chat
+2026-07-22 12:04:53,733 - src.rag_system - INFO - 🚀 RAGSystem inicializado - Modo: balanced
+2026-07-22 12:04:53,733 - __main__ - INFO - ✅ RAGSystem inicializado correctamente
+2026-07-22 12:04:53,827 - __main__ - INFO - 📊 ChromaDB ya contiene datos, omitiendo procesamiento inicial
+2026-07-22 12:04:53,829 - __main__ - INFO - 🎯 Aplicación inicializada correctamente
+2026-07-22 12:04:53,829 - __main__ - INFO - 🚀 Servidor listo en http://0.0.0.0:5000
+2026-07-22 12:04:53,829 - __main__ - INFO - 🔧 Modo debug: True
+2026-07-22 12:04:53,829 - __main__ - INFO - 📊 Sistema inicializado: True
+2026-07-22 12:04:53,830 - __main__ - INFO - 📁 PDFs en: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 12:04:53,836 - werkzeug - WARNING -  * Debugger is active!
+2026-07-22 12:04:53,840 - werkzeug - INFO -  * Debugger PIN: 343-234-513
+2026-07-22 12:10:32,951 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 12:10:32] "GET / HTTP/1.1" 200 -
+2026-07-22 12:10:34,296 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 12:10:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-22 20:23:53,145 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:23:53] "GET / HTTP/1.1" 200 -
+2026-07-22 20:47:46,520 - __main__ - INFO - 🔍 Pregunta recibida: '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque el contrato de comp...'
+2026-07-22 20:47:46,538 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque'
+2026-07-22 20:47:48,924 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 20:47:48,939 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 20:47:48,943 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p30 - score: 0.665, relevancia: 1.000
+2026-07-22 20:47:48,944 - src.rag_system - INFO -    2. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p121 - score: 0.616, relevancia: 0.996
+2026-07-22 20:47:48,945 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p32 - score: 0.609, relevancia: 0.839
+2026-07-22 20:47:48,946 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 20:47:48,946 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 2190 caracteres
+2026-07-22 20:47:48,947 - src.rag_system - INFO - 📊 Calidad mejorada: 0.945
+2026-07-22 20:47:48,947 - src.rag_system - INFO - 📝 Contexto: 2190 chars, 3 fuentes
+2026-07-22 20:47:48,951 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 20:47:51,017 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 20:47:51,027 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=4.4890s avg_without_cache=4.4890s cache_entries=0
+2026-07-22 20:47:51,028 - __main__ - INFO - ✅ Pregunta procesada en 4.50s - Resultados: 3
+2026-07-22 20:47:51,030 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:47:51] "POST /ask HTTP/1.1" 200 -
+2026-07-22 20:49:10,172 - __main__ - INFO - 🔍 Pregunta recibida: '¿Los precedentes de observancia obligatoria se aplican inmediatamente a los títulos que ya se encuen...'
+2026-07-22 20:49:10,173 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Los precedentes de observancia obligatoria se aplican inmediatamente a los títu'
+2026-07-22 20:49:11,208 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 20:49:11,209 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 20:49:11,209 - src.rag_system - INFO -    1. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p27 - score: 0.778, relevancia: 1.000
+2026-07-22 20:49:11,210 - src.rag_system - INFO -    2. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p97 - score: 0.749, relevancia: 1.000
+2026-07-22 20:49:11,210 - src.rag_system - INFO -    3. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p97 - score: 0.729, relevancia: 1.000
+2026-07-22 20:49:11,211 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 20:49:11,211 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 1958 caracteres
+2026-07-22 20:49:11,212 - src.rag_system - INFO - 📊 Calidad mejorada: 1.000
+2026-07-22 20:49:11,212 - src.rag_system - INFO - 📝 Contexto: 1958 chars, 3 fuentes
+2026-07-22 20:49:11,213 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 20:49:12,617 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 20:49:12,620 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=2.4464s avg_without_cache=3.4677s cache_entries=1
+2026-07-22 20:49:12,621 - __main__ - INFO - ✅ Pregunta procesada en 2.45s - Resultados: 3
+2026-07-22 20:49:12,623 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:49:12] "POST /ask HTTP/1.1" 200 -
+2026-07-22 20:49:26,986 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 20:49:26,986 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Qué relación existe entre los precedentes de observancia obligatoria y los acue'
+2026-07-22 20:49:28,090 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 20:49:28,092 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 20:49:28,094 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p2 - score: 0.877, relevancia: 1.000
+2026-07-22 20:49:28,094 - src.rag_system - INFO -    2. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p39 - score: 0.846, relevancia: 1.000
+2026-07-22 20:49:28,096 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p60 - score: 0.807, relevancia: 1.000
+2026-07-22 20:49:28,096 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 20:49:28,097 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 1298 caracteres
+2026-07-22 20:49:28,097 - src.rag_system - INFO - 📊 Calidad mejorada: 1.000
+2026-07-22 20:49:28,098 - src.rag_system - INFO - 📝 Contexto: 1298 chars, 3 fuentes
+2026-07-22 20:49:28,099 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 20:49:29,594 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 20:49:29,594 - src.deepseek_client - WARNING - event=circuit_breaker_opened reason=threshold_reached threshold=3 consecutive_failures=3
+2026-07-22 20:49:29,596 - src.deepseek_client - INFO - event=circuit_state_change from=CLOSED to=OPEN
+2026-07-22 20:49:29,601 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=2.6142s avg_without_cache=3.1832s cache_entries=2
+2026-07-22 20:49:29,602 - __main__ - INFO - ✅ Pregunta procesada en 2.61s - Resultados: 3
+2026-07-22 20:49:29,603 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:49:29] "POST /ask HTTP/1.1" 200 -
+2026-07-22 20:50:09,593 - __main__ - INFO - 🔍 Pregunta recibida: 'Cuanto es 2 + 2?...'
+2026-07-22 20:50:09,594 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): 'Cuanto es 2 + 2?'
+2026-07-22 20:50:10,455 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 20:50:10,456 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 20:50:10,457 - src.rag_system - INFO -    1. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p96 - score: 0.482, relevancia: 0.482
+2026-07-22 20:50:10,457 - src.rag_system - INFO -    2. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p54 - score: 0.462, relevancia: 0.462
+2026-07-22 20:50:10,458 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p111 - score: 0.460, relevancia: 0.460
+2026-07-22 20:50:10,458 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 20:50:10,458 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 1754 caracteres
+2026-07-22 20:50:10,459 - src.rag_system - INFO - 📊 Calidad mejorada: 0.468
+2026-07-22 20:50:10,459 - src.rag_system - INFO - 📝 Contexto: 1754 chars, 3 fuentes
+2026-07-22 20:50:10,460 - src.deepseek_client - WARNING - event=circuit_breaker_rejected state=OPEN seconds_until_probe=19.1
+2026-07-22 20:50:10,460 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=0.8664s avg_without_cache=2.6040s cache_entries=3
+2026-07-22 20:50:10,461 - __main__ - INFO - ✅ Pregunta procesada en 0.87s - Resultados: 3
+2026-07-22 20:50:10,462 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:50:10] "POST /ask HTTP/1.1" 200 -
+2026-07-22 20:50:35,712 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:50:35] "GET / HTTP/1.1" 200 -
+2026-07-22 20:57:12,562 - src.rag_system - INFO - event=cache_cleared entries_removed=4 hits=0 misses=4 hit_rate=0.0%
+2026-07-22 20:57:12,563 - __main__ - INFO - 🧹 Cache limpiada manualmente
+2026-07-22 20:57:12,565 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:57:12] "POST /clear-cache HTTP/1.1" 200 -
+2026-07-22 20:57:25,580 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 20:57:25] "GET /system-status HTTP/1.1" 200 -
+2026-07-22 21:06:11,187 - __main__ - INFO - 🔍 Pregunta recibida: '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque el contrato de comp...'
+2026-07-22 21:06:11,188 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque'
+2026-07-22 21:06:11,636 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 21:06:11,636 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 21:06:11,636 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p30 - score: 0.665, relevancia: 1.000
+2026-07-22 21:06:11,636 - src.rag_system - INFO -    2. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p121 - score: 0.616, relevancia: 0.996
+2026-07-22 21:06:11,636 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p32 - score: 0.609, relevancia: 0.839
+2026-07-22 21:06:11,637 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 21:06:11,637 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 2190 caracteres
+2026-07-22 21:06:11,637 - src.rag_system - INFO - 📊 Calidad mejorada: 0.945
+2026-07-22 21:06:11,637 - src.rag_system - INFO - 📝 Contexto: 2190 chars, 3 fuentes
+2026-07-22 21:06:11,637 - src.deepseek_client - INFO - event=circuit_state_change from=OPEN to=HALF_OPEN
+2026-07-22 21:06:11,637 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 21:06:12,531 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 21:06:12,531 - src.deepseek_client - WARNING - event=circuit_breaker_opened reason=probe_failed consecutive_failures=4
+2026-07-22 21:06:12,531 - src.deepseek_client - INFO - event=circuit_state_change from=HALF_OPEN to=OPEN
+2026-07-22 21:06:12,533 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=1.3450s avg_without_cache=2.3522s cache_entries=0
+2026-07-22 21:06:12,535 - __main__ - INFO - ✅ Pregunta procesada en 1.35s - Resultados: 3
+2026-07-22 21:06:12,535 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:06:12] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:06:49,851 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:06:49,851 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Qué relación existe entre los precedentes de observancia obligatoria y los acue'
+2026-07-22 21:06:50,121 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 21:06:50,121 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 21:06:50,121 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p2 - score: 0.877, relevancia: 1.000
+2026-07-22 21:06:50,121 - src.rag_system - INFO -    2. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p39 - score: 0.846, relevancia: 1.000
+2026-07-22 21:06:50,121 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p60 - score: 0.807, relevancia: 1.000
+2026-07-22 21:06:50,122 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 21:06:50,122 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 1298 caracteres
+2026-07-22 21:06:50,122 - src.rag_system - INFO - 📊 Calidad mejorada: 1.000
+2026-07-22 21:06:50,122 - src.rag_system - INFO - 📝 Contexto: 1298 chars, 3 fuentes
+2026-07-22 21:06:50,122 - src.deepseek_client - WARNING - event=circuit_breaker_rejected state=OPEN seconds_until_probe=22.4
+2026-07-22 21:06:50,122 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=0.2710s avg_without_cache=2.0053s cache_entries=1
+2026-07-22 21:06:50,122 - __main__ - INFO - ✅ Pregunta procesada en 0.27s - Resultados: 3
+2026-07-22 21:06:50,123 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:06:50] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:07:07,141 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:07:07,145 - src.rag_system - INFO - event=cache_hit hit_rate=14.3% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=2.01s cache_entries=2
+2026-07-22 21:07:07,145 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:07:07,146 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:07:07] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:07:32,529 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:07:32,530 - src.rag_system - INFO - event=cache_hit hit_rate=25.0% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=4.01s cache_entries=2
+2026-07-22 21:07:32,530 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:07:32,531 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:07:32] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:07:39,783 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:07:39] "GET / HTTP/1.1" 200 -
+2026-07-22 21:07:41,459 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:07:41,460 - src.rag_system - INFO - event=cache_hit hit_rate=33.3% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=6.02s cache_entries=2
+2026-07-22 21:07:41,460 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:07:41,461 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:07:41] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:07:47,539 - __main__ - INFO - 🔄 Iniciando procesamiento de PDFs con estrategia: balanced
+2026-07-22 21:07:47,543 - src.rag_system - INFO - Iniciando procesamiento de 2 PDFs
+2026-07-22 21:07:47,547 - src.pdf_processor - INFO - 📄 Procesando ACUERDOS PLENARIOS FINAL hasta la 305.pdf con estrategia 'adaptive'
+2026-07-22 21:07:49,291 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 1 pies de página
+2026-07-22 21:07:49,293 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 2
+2026-07-22 21:07:49,295 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:07:49,492 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:49,493 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 3
+2026-07-22 21:07:49,494 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:49,674 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:49,675 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 4
+2026-07-22 21:07:49,676 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:49,888 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:49,892 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 5
+2026-07-22 21:07:49,893 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:50,332 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:50,336 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 6
+2026-07-22 21:07:50,338 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:50,611 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:50,617 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 7
+2026-07-22 21:07:50,618 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:50,903 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:50,908 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 8
+2026-07-22 21:07:50,910 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:51,140 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:51,141 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 9
+2026-07-22 21:07:51,147 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:51,478 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:51,482 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 10
+2026-07-22 21:07:51,485 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:51,859 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:51,862 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 11
+2026-07-22 21:07:51,863 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:52,366 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:52,371 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 12
+2026-07-22 21:07:52,373 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:52,624 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:52,627 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 13
+2026-07-22 21:07:52,630 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:52,820 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:52,823 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 14
+2026-07-22 21:07:52,824 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:53,033 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:53,034 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 15
+2026-07-22 21:07:53,035 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:07:53,201 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:53,202 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 16
+2026-07-22 21:07:53,203 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:53,400 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:53,403 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 17
+2026-07-22 21:07:53,405 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:53,629 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:53,631 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 18
+2026-07-22 21:07:53,631 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:53,844 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:53,845 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 19
+2026-07-22 21:07:53,846 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:54,419 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:54,421 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 20
+2026-07-22 21:07:54,423 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:54,673 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:54,676 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 21
+2026-07-22 21:07:54,680 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:54,891 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:54,892 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 22
+2026-07-22 21:07:54,892 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:07:55,041 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 1 pies de página
+2026-07-22 21:07:55,042 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 23
+2026-07-22 21:07:55,042 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:55,263 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:55,265 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 24
+2026-07-22 21:07:55,266 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:55,478 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:55,479 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 25
+2026-07-22 21:07:55,480 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:55,628 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:55,629 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 26
+2026-07-22 21:07:55,630 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:55,826 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:55,828 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 27
+2026-07-22 21:07:55,829 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:56,005 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,007 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 28
+2026-07-22 21:07:56,011 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:56,223 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,224 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 29
+2026-07-22 21:07:56,227 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:56,391 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,392 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 30
+2026-07-22 21:07:56,393 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:56,588 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,593 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 31
+2026-07-22 21:07:56,595 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:56,695 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,696 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 32
+2026-07-22 21:07:56,697 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:56,896 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:56,901 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 33
+2026-07-22 21:07:56,906 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:07:57,488 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:57,490 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 34
+2026-07-22 21:07:57,491 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:57,639 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:57,642 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 35
+2026-07-22 21:07:57,649 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:57,803 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:57,805 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 36
+2026-07-22 21:07:57,806 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:07:57,991 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:57,994 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 37
+2026-07-22 21:07:57,995 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:58,211 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,212 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 38
+2026-07-22 21:07:58,212 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:58,335 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,336 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 39
+2026-07-22 21:07:58,336 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:58,470 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,471 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 40
+2026-07-22 21:07:58,471 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:58,606 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,608 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 41
+2026-07-22 21:07:58,609 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:58,768 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,769 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 42
+2026-07-22 21:07:58,769 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:58,950 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:58,951 - src.text_processor - INFO - 📊 Párrafos detectados: 4 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 43
+2026-07-22 21:07:58,953 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:59,132 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,134 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 44
+2026-07-22 21:07:59,141 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:59,295 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,295 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 45
+2026-07-22 21:07:59,296 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:07:59,469 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,471 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 46
+2026-07-22 21:07:59,474 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:07:59,613 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,618 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 47
+2026-07-22 21:07:59,621 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:07:59,807 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,810 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 48
+2026-07-22 21:07:59,814 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:07:59,976 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:07:59,977 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 49
+2026-07-22 21:07:59,978 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:00,456 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:00,458 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 50
+2026-07-22 21:08:00,459 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:00,605 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:00,606 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 51
+2026-07-22 21:08:00,606 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:08:00,752 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:00,756 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 52
+2026-07-22 21:08:00,758 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:00,914 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:00,916 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 53
+2026-07-22 21:08:00,918 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:01,140 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:01,141 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 54
+2026-07-22 21:08:01,144 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:01,338 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:01,340 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 55
+2026-07-22 21:08:01,343 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:01,526 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:01,527 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 56
+2026-07-22 21:08:01,527 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:01,716 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:01,718 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 57
+2026-07-22 21:08:01,719 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:01,949 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:01,952 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 58
+2026-07-22 21:08:01,953 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:08:02,184 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:02,186 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 59
+2026-07-22 21:08:02,187 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:02,439 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:02,441 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 60
+2026-07-22 21:08:02,445 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:02,630 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:02,631 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 61
+2026-07-22 21:08:02,632 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:02,853 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:02,856 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 62
+2026-07-22 21:08:02,857 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:03,141 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,148 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 63
+2026-07-22 21:08:03,151 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:03,359 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,360 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 64
+2026-07-22 21:08:03,362 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:03,371 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:08:03] "GET / HTTP/1.1" 200 -
+2026-07-22 21:08:03,509 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,511 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 65
+2026-07-22 21:08:03,512 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:03,673 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,675 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 66
+2026-07-22 21:08:03,676 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:03,823 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,824 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 67
+2026-07-22 21:08:03,825 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:03,978 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:03,980 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 68
+2026-07-22 21:08:03,982 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:04,569 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:04,571 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 69
+2026-07-22 21:08:04,573 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:04,729 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:04,730 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 70
+2026-07-22 21:08:04,732 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:04,835 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:04,836 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 71
+2026-07-22 21:08:04,837 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:04,968 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:04,969 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 72
+2026-07-22 21:08:04,969 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:05,124 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:05,125 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 73
+2026-07-22 21:08:05,126 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:05,348 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:05,350 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 74
+2026-07-22 21:08:05,351 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:05,559 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:05,562 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 75
+2026-07-22 21:08:05,563 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:08:05,790 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:05,791 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 76
+2026-07-22 21:08:05,793 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:05,980 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:05,982 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 77
+2026-07-22 21:08:05,984 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:06,169 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:06,172 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 78
+2026-07-22 21:08:06,174 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:06,334 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:06,337 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 79
+2026-07-22 21:08:06,338 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:06,518 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:06,518 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 80
+2026-07-22 21:08:06,522 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:06,710 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:06,712 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 81
+2026-07-22 21:08:06,713 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:06,902 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:06,904 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 82
+2026-07-22 21:08:06,908 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:07,038 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,039 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 83
+2026-07-22 21:08:07,042 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:07,213 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,216 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 84
+2026-07-22 21:08:07,217 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:07,402 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,404 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 85
+2026-07-22 21:08:07,405 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:07,579 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,581 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 86
+2026-07-22 21:08:07,581 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:07,759 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,761 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 87
+2026-07-22 21:08:07,761 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:07,955 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:07,956 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 88
+2026-07-22 21:08:07,957 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:08,086 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:08,087 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 89
+2026-07-22 21:08:08,088 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:08,265 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:08,266 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 90
+2026-07-22 21:08:08,268 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:08,398 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:08,399 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 91
+2026-07-22 21:08:08,400 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:08,610 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:08,612 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 92
+2026-07-22 21:08:08,614 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:08,615 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:08:08,641 - src.rag_system - INFO - event=cache_hit hit_rate=40.0% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=8.02s cache_entries=2
+2026-07-22 21:08:08,657 - __main__ - INFO - ✅ Pregunta procesada en 0.02s - Resultados: 3
+2026-07-22 21:08:08,705 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:08:08] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:08:08,763 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:08,765 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 93
+2026-07-22 21:08:08,769 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:09,358 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:09,359 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 94
+2026-07-22 21:08:09,360 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:09,461 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:09,462 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 95
+2026-07-22 21:08:09,462 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:09,590 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:09,592 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 96
+2026-07-22 21:08:09,593 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:09,704 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:09,706 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 97
+2026-07-22 21:08:09,708 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:09,917 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:09,920 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 98
+2026-07-22 21:08:09,925 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:10,103 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:10,105 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 99
+2026-07-22 21:08:10,108 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:10,137 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 1 pies de página
+2026-07-22 21:08:10,139 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en ACUERDOS PLENARIOS FINAL hasta la 305.pdf página 100
+2026-07-22 21:08:10,140 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:08:10,146 - src.pdf_processor - INFO - ✅ ACUERDOS PLENARIOS FINAL hasta la 305.pdf: 411 chunks creados usando pdfplumber_primary
+2026-07-22 21:08:10,147 - src.pdf_processor - INFO - 📄 Procesando PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf con estrategia 'adaptive'
+2026-07-22 21:08:10,929 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:10,930 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 1
+2026-07-22 21:08:10,930 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:08:10,938 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:10,939 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 2
+2026-07-22 21:08:10,939 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:08:11,144 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:11,144 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 3
+2026-07-22 21:08:11,146 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:11,298 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:11,299 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 4
+2026-07-22 21:08:11,300 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:11,480 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:11,482 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 5
+2026-07-22 21:08:11,482 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:11,677 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:11,679 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 6
+2026-07-22 21:08:11,680 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:11,864 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:11,866 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 7
+2026-07-22 21:08:11,867 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:12,085 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:12,088 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 8
+2026-07-22 21:08:12,089 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:12,383 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:12,389 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 9
+2026-07-22 21:08:12,391 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:12,642 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:12,643 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 10
+2026-07-22 21:08:12,643 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:12,936 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:12,937 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 11
+2026-07-22 21:08:12,938 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:13,288 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:13,291 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 12
+2026-07-22 21:08:13,295 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:14,595 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:14,597 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 13
+2026-07-22 21:08:14,601 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:14,893 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:14,898 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 14
+2026-07-22 21:08:14,899 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:15,186 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:15,188 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 15
+2026-07-22 21:08:15,189 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:15,461 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:15,464 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 16
+2026-07-22 21:08:15,470 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:15,858 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:15,863 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 17
+2026-07-22 21:08:15,868 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:16,238 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:16,239 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 18
+2026-07-22 21:08:16,239 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:16,406 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:16,407 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 19
+2026-07-22 21:08:16,409 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:17,166 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:17,173 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 20
+2026-07-22 21:08:17,174 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:17,484 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:17,486 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 21
+2026-07-22 21:08:17,489 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:17,801 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:17,804 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 22
+2026-07-22 21:08:17,805 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:18,120 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,121 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 23
+2026-07-22 21:08:18,121 - src.text_processor - INFO - ✅ Chunks finales creados: 2
+2026-07-22 21:08:18,225 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,226 - src.text_processor - INFO - 📊 Párrafos detectados: 1 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 24
+2026-07-22 21:08:18,227 - src.text_processor - INFO - ✅ Chunks finales creados: 1
+2026-07-22 21:08:18,343 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,348 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 25
+2026-07-22 21:08:18,354 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:18,518 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,520 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 26
+2026-07-22 21:08:18,521 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:18,641 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,642 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 27
+2026-07-22 21:08:18,643 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:18,784 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:18,788 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 28
+2026-07-22 21:08:18,790 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:19,001 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,019 - src.text_processor - INFO - 📊 Párrafos detectados: 4 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 29
+2026-07-22 21:08:19,022 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:19,226 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,229 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 30
+2026-07-22 21:08:19,232 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:19,368 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,371 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 31
+2026-07-22 21:08:19,372 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:19,460 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,460 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 32
+2026-07-22 21:08:19,461 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:19,542 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,543 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 33
+2026-07-22 21:08:19,544 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:19,659 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,661 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 34
+2026-07-22 21:08:19,661 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:19,868 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:19,871 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 35
+2026-07-22 21:08:19,874 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:20,481 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:20,484 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 36
+2026-07-22 21:08:20,487 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:20,717 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:20,719 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 37
+2026-07-22 21:08:20,724 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:20,964 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:20,968 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 38
+2026-07-22 21:08:20,974 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:21,194 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:21,197 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 39
+2026-07-22 21:08:21,205 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:21,388 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:21,392 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 40
+2026-07-22 21:08:21,393 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:21,590 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:21,593 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 41
+2026-07-22 21:08:21,596 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:21,806 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:21,808 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 42
+2026-07-22 21:08:21,813 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:22,024 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:22,027 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 43
+2026-07-22 21:08:22,031 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:22,286 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:22,288 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 44
+2026-07-22 21:08:22,290 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:22,471 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:22,475 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 45
+2026-07-22 21:08:22,480 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:22,665 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:22,668 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 46
+2026-07-22 21:08:22,671 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:22,811 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:22,812 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 47
+2026-07-22 21:08:22,812 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:23,035 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,038 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 48
+2026-07-22 21:08:23,040 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:23,166 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,168 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 49
+2026-07-22 21:08:23,168 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:23,373 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,376 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 50
+2026-07-22 21:08:23,382 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:23,530 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,538 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 51
+2026-07-22 21:08:23,540 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:23,802 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,804 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 52
+2026-07-22 21:08:23,806 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:23,980 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:23,982 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 53
+2026-07-22 21:08:23,982 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:24,085 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:24,086 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 54
+2026-07-22 21:08:24,087 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:24,819 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:24,823 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 55
+2026-07-22 21:08:24,828 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:25,015 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,018 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 56
+2026-07-22 21:08:25,020 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:25,122 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,126 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 57
+2026-07-22 21:08:25,126 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:25,216 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,216 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 58
+2026-07-22 21:08:25,217 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:25,325 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,326 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 59
+2026-07-22 21:08:25,327 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:25,438 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,443 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 60
+2026-07-22 21:08:25,445 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:25,524 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:25,525 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 61
+2026-07-22 21:08:25,525 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:25,600 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,601 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 62
+2026-07-22 21:08:25,602 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:25,693 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,695 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 63
+2026-07-22 21:08:25,696 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:25,786 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,787 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 64
+2026-07-22 21:08:25,787 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:25,920 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:25,922 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 65
+2026-07-22 21:08:25,925 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:26,060 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:26,066 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 66
+2026-07-22 21:08:26,066 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:26,248 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:26,254 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 67
+2026-07-22 21:08:26,259 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:26,370 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:26,373 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 68
+2026-07-22 21:08:26,376 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:26,541 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:26,542 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 69
+2026-07-22 21:08:26,543 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:26,725 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:26,730 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 70
+2026-07-22 21:08:26,735 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:26,847 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:26,848 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 71
+2026-07-22 21:08:26,849 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:26,947 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:26,948 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 72
+2026-07-22 21:08:26,948 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,049 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:27,050 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 73
+2026-07-22 21:08:27,051 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,154 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:27,157 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 74
+2026-07-22 21:08:27,157 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,261 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,262 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 75
+2026-07-22 21:08:27,262 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,334 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,336 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 76
+2026-07-22 21:08:27,337 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,457 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,458 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 77
+2026-07-22 21:08:27,458 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,536 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,536 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 78
+2026-07-22 21:08:27,537 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,603 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,605 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 79
+2026-07-22 21:08:27,606 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:27,710 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,711 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 80
+2026-07-22 21:08:27,711 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:27,816 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:27,820 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 81
+2026-07-22 21:08:27,822 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:28,456 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:28,458 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 82
+2026-07-22 21:08:28,461 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:28,552 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:28,553 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 83
+2026-07-22 21:08:28,554 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:28,612 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:08:28] "GET / HTTP/1.1" 200 -
+2026-07-22 21:08:28,692 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:28,694 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 84
+2026-07-22 21:08:28,695 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:28,813 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:28,816 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 85
+2026-07-22 21:08:28,823 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:28,917 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:28,918 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 86
+2026-07-22 21:08:28,919 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,002 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,008 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 87
+2026-07-22 21:08:29,015 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,145 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,148 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 88
+2026-07-22 21:08:29,150 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,225 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:29,231 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 89
+2026-07-22 21:08:29,232 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,368 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,377 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 90
+2026-07-22 21:08:29,380 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:29,474 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:29,480 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 91
+2026-07-22 21:08:29,481 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,597 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,603 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 92
+2026-07-22 21:08:29,604 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:29,692 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,697 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 93
+2026-07-22 21:08:29,698 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:29,875 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:29,876 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 94
+2026-07-22 21:08:29,877 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:30,022 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:30,024 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 95
+2026-07-22 21:08:30,027 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:30,113 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,114 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 96
+2026-07-22 21:08:30,114 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:30,233 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:30,235 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 97
+2026-07-22 21:08:30,236 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:30,358 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,360 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 98
+2026-07-22 21:08:30,362 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:30,473 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,475 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 99
+2026-07-22 21:08:30,476 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:30,596 - src.text_processor - INFO - 🗑️ Eliminadas 2 cabeceras y 0 pies de página
+2026-07-22 21:08:30,598 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 100
+2026-07-22 21:08:30,599 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:30,710 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,712 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 101
+2026-07-22 21:08:30,712 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:30,801 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,802 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 102
+2026-07-22 21:08:30,802 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:30,932 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:30,934 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 103
+2026-07-22 21:08:30,935 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:31,150 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,157 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 104
+2026-07-22 21:08:31,161 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:31,324 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,326 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 105
+2026-07-22 21:08:31,327 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:31,504 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,507 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 106
+2026-07-22 21:08:31,517 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:31,623 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,630 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 107
+2026-07-22 21:08:31,634 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:31,764 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,768 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 108
+2026-07-22 21:08:31,771 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:31,965 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:31,972 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 109
+2026-07-22 21:08:31,975 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:32,199 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:32,202 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 110
+2026-07-22 21:08:32,204 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:08:32,410 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:32,411 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 111
+2026-07-22 21:08:32,414 - src.text_processor - INFO - ✅ Chunks finales creados: 6
+2026-07-22 21:08:33,077 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,079 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 112
+2026-07-22 21:08:33,084 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:33,265 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,271 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 113
+2026-07-22 21:08:33,275 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:33,463 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,472 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 114
+2026-07-22 21:08:33,478 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:33,615 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,617 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 115
+2026-07-22 21:08:33,622 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:33,786 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,791 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 116
+2026-07-22 21:08:33,797 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:33,924 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:33,931 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 117
+2026-07-22 21:08:33,934 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:34,080 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,083 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 118
+2026-07-22 21:08:34,088 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:34,212 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,214 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 119
+2026-07-22 21:08:34,214 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:34,303 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,305 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 120
+2026-07-22 21:08:34,306 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:34,400 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,402 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 121
+2026-07-22 21:08:34,402 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:34,523 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,526 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 122
+2026-07-22 21:08:34,526 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:34,699 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,701 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 123
+2026-07-22 21:08:34,703 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:34,863 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:34,864 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 124
+2026-07-22 21:08:34,864 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:35,025 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,026 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 125
+2026-07-22 21:08:35,027 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:35,170 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,171 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 126
+2026-07-22 21:08:35,171 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:35,273 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,274 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 127
+2026-07-22 21:08:35,274 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:35,412 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,413 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 128
+2026-07-22 21:08:35,414 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:35,504 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,505 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 129
+2026-07-22 21:08:35,513 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:35,623 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,625 - src.text_processor - INFO - 📊 Párrafos detectados: 3 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 130
+2026-07-22 21:08:35,626 - src.text_processor - INFO - ✅ Chunks finales creados: 5
+2026-07-22 21:08:35,714 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,715 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 131
+2026-07-22 21:08:35,716 - src.text_processor - INFO - ✅ Chunks finales creados: 3
+2026-07-22 21:08:35,852 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,854 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 132
+2026-07-22 21:08:35,855 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:35,962 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:35,964 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 133
+2026-07-22 21:08:35,964 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:36,100 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:36,101 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 134
+2026-07-22 21:08:36,102 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:36,200 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:36,202 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 135
+2026-07-22 21:08:36,203 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:36,335 - src.text_processor - INFO - 🗑️ Eliminadas 1 cabeceras y 0 pies de página
+2026-07-22 21:08:36,336 - src.text_processor - INFO - 📊 Párrafos detectados: 2 en PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf página 136
+2026-07-22 21:08:36,337 - src.text_processor - INFO - ✅ Chunks finales creados: 4
+2026-07-22 21:08:36,340 - src.pdf_processor - INFO - ✅ PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf: 504 chunks creados usando pdfplumber_primary
+2026-07-22 21:08:36,341 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:38,170 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:38,170 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:39,969 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:39,969 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:41,771 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:41,772 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:43,483 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:43,483 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:45,087 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:45,088 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:46,803 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:46,804 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:48,475 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:48,479 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:50,132 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:50,133 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:51,693 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:51,693 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:53,373 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:53,373 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:53,735 - backoff - INFO - Backing off send_request(...) for 0.5s (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Read timed out. (read timeout=15))
+2026-07-22 21:08:55,241 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:55,241 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:56,934 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:56,937 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:08:58,729 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:08:58,730 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:09:00,513 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:09:00,513 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:09:02,345 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:09:02,346 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:09:03,880 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:09:03,881 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:09:05,547 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:09:05,547 - src.chroma_manager - INFO - 📦 Almacenando 50 documentos únicos de 50 originales
+2026-07-22 21:09:07,269 - src.chroma_manager - INFO - ✅ 50 documentos almacenados en ChromaDB
+2026-07-22 21:09:07,269 - src.chroma_manager - INFO - 📦 Almacenando 4 documentos únicos de 4 originales
+2026-07-22 21:09:07,719 - src.chroma_manager - INFO - ✅ 4 documentos almacenados en ChromaDB
+2026-07-22 21:09:07,720 - src.rag_system - ERROR - Error en procesamiento masivo: 'RAGSystem' object has no attribute '_register_processing_results'
+2026-07-22 21:09:07,721 - __main__ - INFO - ✅ Procesamiento completado en 80.18s
+2026-07-22 21:09:07,721 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:09:07] "POST /process-pdfs HTTP/1.1" 200 -
+2026-07-22 21:09:16,101 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:09:16] "GET / HTTP/1.1" 200 -
+2026-07-22 21:09:19,446 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:09:19,447 - src.rag_system - INFO - event=cache_hit hit_rate=45.5% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=10.03s cache_entries=2
+2026-07-22 21:09:19,447 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:09:19,448 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:09:19] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:09:28,709 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:09:28] "GET / HTTP/1.1" 200 -
+2026-07-22 21:10:22,787 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:10:22,787 - src.rag_system - INFO - event=cache_hit hit_rate=50.0% time_with_cache=0.0000s avg_without_cache=2.0053s total_saved=12.03s cache_entries=2
+2026-07-22 21:10:22,788 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:10:22,789 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:10:22] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:10:25,548 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:10:25] "GET / HTTP/1.1" 200 -
+2026-07-22 21:11:49,089 - __main__ - INFO - 🚀 Iniciando RegistroConecta...
+2026-07-22 21:11:49,091 - __main__ - INFO - 📁 Directorio PDFs: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 21:11:49,091 - __main__ - INFO - 📁 Directorio ChromaDB: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\chroma_db
+2026-07-22 21:11:49,091 - __main__ - INFO - 📁 Directorio Logs: ./logs
+2026-07-22 21:11:49,091 - __main__ - INFO - 📁 Directorio Data: ./data
+2026-07-22 21:11:49,091 - __main__ - INFO - 🔄 Inicializando RAGSystem...
+2026-07-22 21:11:49,206 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-07-22 21:11:49,307 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2026-07-22 21:11:49,308 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2026-07-22 21:11:53,170 - src.embedding_service - INFO - ✅ EmbeddingService inicializado (Singleton)
+2026-07-22 21:11:53,170 - src.chroma_manager - INFO - ✅ ChromaDB inicializado correctamente
+2026-07-22 21:11:53,173 - src.deepseek_client - INFO - ✅ DeepSeekClient inicializado - Modelo: deepseek-chat
+2026-07-22 21:11:53,174 - src.rag_system - INFO - 🚀 RAGSystem inicializado - Modo: balanced
+2026-07-22 21:11:53,174 - __main__ - INFO - ✅ RAGSystem inicializado correctamente
+2026-07-22 21:11:53,267 - __main__ - INFO - 📊 ChromaDB ya contiene datos, omitiendo procesamiento inicial
+2026-07-22 21:11:53,268 - __main__ - INFO - 🎯 Aplicación inicializada correctamente
+2026-07-22 21:11:53,268 - __main__ - INFO - 🚀 Servidor listo en http://0.0.0.0:5000
+2026-07-22 21:11:53,268 - __main__ - INFO - 🔧 Modo debug: True
+2026-07-22 21:11:53,268 - __main__ - INFO - 📊 Sistema inicializado: True
+2026-07-22 21:11:53,268 - __main__ - INFO - 📁 PDFs en: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 21:11:53,296 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.18.55:5000
+2026-07-22 21:11:53,296 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-22 21:11:53,299 - werkzeug - INFO -  * Restarting with stat
+2026-07-22 21:11:58,667 - __main__ - INFO - 🚀 Iniciando RegistroConecta...
+2026-07-22 21:11:58,667 - __main__ - INFO - 📁 Directorio PDFs: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 21:11:58,667 - __main__ - INFO - 📁 Directorio ChromaDB: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\chroma_db
+2026-07-22 21:11:58,668 - __main__ - INFO - 📁 Directorio Logs: ./logs
+2026-07-22 21:11:58,668 - __main__ - INFO - 📁 Directorio Data: ./data
+2026-07-22 21:11:58,668 - __main__ - INFO - 🔄 Inicializando RAGSystem...
+2026-07-22 21:11:58,686 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-07-22 21:11:58,763 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2026-07-22 21:11:58,763 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2026-07-22 21:12:01,418 - src.embedding_service - INFO - ✅ EmbeddingService inicializado (Singleton)
+2026-07-22 21:12:01,419 - src.chroma_manager - INFO - ✅ ChromaDB inicializado correctamente
+2026-07-22 21:12:01,421 - src.deepseek_client - INFO - ✅ DeepSeekClient inicializado - Modelo: deepseek-chat
+2026-07-22 21:12:01,421 - src.rag_system - INFO - 🚀 RAGSystem inicializado - Modo: balanced
+2026-07-22 21:12:01,422 - __main__ - INFO - ✅ RAGSystem inicializado correctamente
+2026-07-22 21:12:01,479 - __main__ - INFO - 📊 ChromaDB ya contiene datos, omitiendo procesamiento inicial
+2026-07-22 21:12:01,479 - __main__ - INFO - 🎯 Aplicación inicializada correctamente
+2026-07-22 21:12:01,479 - __main__ - INFO - 🚀 Servidor listo en http://0.0.0.0:5000
+2026-07-22 21:12:01,479 - __main__ - INFO - 🔧 Modo debug: True
+2026-07-22 21:12:01,479 - __main__ - INFO - 📊 Sistema inicializado: True
+2026-07-22 21:12:01,479 - __main__ - INFO - 📁 PDFs en: C:\Users\mauro\Downloads\REGISTRO-CONECTA-RAG-arquitectura\data\pdfs
+2026-07-22 21:12:01,483 - werkzeug - WARNING -  * Debugger is active!
+2026-07-22 21:12:01,486 - werkzeug - INFO -  * Debugger PIN: 343-234-513
+2026-07-22 21:12:44,903 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:12:44] "GET / HTTP/1.1" 200 -
+2026-07-22 21:13:29,920 - __main__ - INFO - 🔍 Pregunta recibida: '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque el contrato de comp...'
+2026-07-22 21:13:29,921 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque'
+2026-07-22 21:13:30,814 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 21:13:30,815 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 21:13:30,816 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p30 - score: 0.665, relevancia: 1.000
+2026-07-22 21:13:30,817 - src.rag_system - INFO -    2. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p121 - score: 0.616, relevancia: 0.996
+2026-07-22 21:13:30,817 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p32 - score: 0.609, relevancia: 0.839
+2026-07-22 21:13:30,818 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 21:13:30,818 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 2190 caracteres
+2026-07-22 21:13:30,819 - src.rag_system - INFO - 📊 Calidad mejorada: 0.945
+2026-07-22 21:13:30,819 - src.rag_system - INFO - 📝 Contexto: 2190 chars, 3 fuentes
+2026-07-22 21:13:30,819 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 21:13:31,676 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 21:13:31,681 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=1.7603s avg_without_cache=1.7603s cache_entries=0
+2026-07-22 21:13:31,682 - __main__ - INFO - ✅ Pregunta procesada en 1.76s - Resultados: 3
+2026-07-22 21:13:31,684 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:13:31] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:14:10,874 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:14:10,875 - src.rag_system - INFO - 🔍 Procesando pregunta (cache miss): '¿Qué relación existe entre los precedentes de observancia obligatoria y los acue'
+2026-07-22 21:14:11,323 - src.rag_system - INFO - 📚 Resultados de búsqueda: 3 documentos
+2026-07-22 21:14:11,324 - src.rag_system - INFO - 🔍 DIAGNÓSTICO - Analizando resultados para contexto:
+2026-07-22 21:14:11,324 - src.rag_system - INFO -    1. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p2 - score: 0.877, relevancia: 1.000
+2026-07-22 21:14:11,324 - src.rag_system - INFO -    2. ACUERDOS PLENARIOS FINAL hasta la 305.pdf p39 - score: 0.846, relevancia: 1.000
+2026-07-22 21:14:11,324 - src.rag_system - INFO -    3. PRECEDENTES DE OBSERVANCIA OBLIGATORIA hasta la 305.pdf p60 - score: 0.807, relevancia: 1.000
+2026-07-22 21:14:11,324 - src.rag_system - INFO - 🎯 Filtrado: 3 chunks de 3 originales
+2026-07-22 21:14:11,324 - src.rag_system - INFO - 📝 Contexto OPTIMIZADO: 3/3 chunks, 1298 caracteres
+2026-07-22 21:14:11,324 - src.rag_system - INFO - 📊 Calidad mejorada: 1.000
+2026-07-22 21:14:11,324 - src.rag_system - INFO - 📝 Contexto: 1298 chars, 3 fuentes
+2026-07-22 21:14:11,325 - src.deepseek_client - INFO - 🌐 Enviando solicitud a DeepSeek API...
+2026-07-22 21:14:12,189 - src.deepseek_client - ERROR - ❌ Error API DeepSeek: 401 - {"error":{"message":"Authentication Fails, Your api key: None is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+2026-07-22 21:14:12,190 - src.rag_system - INFO - event=cache_miss hit_rate=0.0% time_without_cache=1.3152s avg_without_cache=1.5377s cache_entries=1
+2026-07-22 21:14:12,190 - __main__ - INFO - ✅ Pregunta procesada en 1.32s - Resultados: 3
+2026-07-22 21:14:12,190 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:14:12] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:15:07,841 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:15:07] "GET /system-status HTTP/1.1" 200 -
+2026-07-22 21:16:16,407 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:16:16] "GET / HTTP/1.1" 200 -
+2026-07-22 21:17:51,959 - __main__ - INFO - 🔍 Pregunta recibida: '¿Qué relación existe entre los precedentes de observancia obligatoria y los acuerdos plenarios del T...'
+2026-07-22 21:17:51,959 - src.rag_system - INFO - event=cache_hit hit_rate=33.3% time_with_cache=0.0000s avg_without_cache=1.5377s total_saved=1.54s cache_entries=2
+2026-07-22 21:17:51,960 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:17:51,961 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:17:51] "POST /ask HTTP/1.1" 200 -
+2026-07-22 21:18:27,895 - __main__ - INFO - 🔍 Pregunta recibida: '¿Es posible inscribir la transferencia de un inmueble que tiene embargos, aunque el contrato de comp...'
+2026-07-22 21:18:27,896 - src.rag_system - INFO - event=cache_hit hit_rate=50.0% time_with_cache=0.0000s avg_without_cache=1.5377s total_saved=3.08s cache_entries=2
+2026-07-22 21:18:27,896 - __main__ - INFO - ✅ Pregunta procesada en 0.00s - Resultados: 3
+2026-07-22 21:18:27,897 - werkzeug - INFO - 127.0.0.1 - - [22/Jul/2026 21:18:27] "POST /ask HTTP/1.1" 200 -

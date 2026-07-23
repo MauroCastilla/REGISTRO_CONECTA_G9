@@ -1,0 +1,785 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegistroConecta - Sistema de Consultas SUNARP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --sunarp-primary: #2C3E50;
+            --sunarp-secondary: #34495E;
+            --sunarp-accent: #E74C3C;
+            --sunarp-gold: #F39C12;
+            --sunarp-light: #ECF0F1;
+            --sunarp-gray: #7F8C8D;
+            --sunarp-dark: #2C3E50;
+            --sunarp-white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            color: var(--sunarp-dark);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: var(--sunarp-primary);
+            color: var(--sunarp-white);
+            padding: 25px;
+            border-radius: var(--radius);
+            margin-bottom: 25px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: var(--sunarp-accent);
+            border-radius: 50%;
+            transform: translate(40%, -40%);
+            opacity: 0.1;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header h1 i {
+            color: var(--sunarp-gold);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .bot-badge {
+            background: var(--sunarp-gold);
+            color: var(--sunarp-dark);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-left: 10px;
+        }
+
+        .sunarp-logo {
+            width: 180px;
+            height: 100px;
+            border-radius: 12px;
+            object-fit: cover; /* Cambia de 'contain' a 'cover' */
+            box-shadow: var(--shadow);
+            margin-left: 20px;
+        }
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .sunarp-logo {
+                margin-left: 0;
+                margin-top: 15px;
+            }
+        }
+
+        .card {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--sunarp-accent);
+        }
+
+        .stats-card {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--sunarp-primary);
+        }
+
+        .card h3, .stats-card h3 {
+            color: var(--sunarp-primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.3em;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--sunarp-light);
+        }
+
+        .stat-item:last-child {
+            border-bottom: none;
+        }
+
+        .stat-value {
+            background: var(--sunarp-primary);
+            color: var(--sunarp-white);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .chat-container {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        .chat-header {
+            background: var(--sunarp-secondary);
+            color: var(--sunarp-white);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .chat-header i {
+            font-size: 1.5em;
+            color: var(--sunarp-gold);
+        }
+
+        .chat-messages {
+            height: 400px;
+            overflow-y: auto;
+            padding: 20px;
+            background: #fafbfc;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            max-width: 80%;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .user-message {
+            margin-left: auto;
+            background: var(--sunarp-primary);
+            color: white;
+            padding: 15px;
+            border-radius: 18px 18px 5px 18px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .bot-message {
+            background: var(--sunarp-white);
+            padding: 15px;
+            border-radius: 18px 18px 18px 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid var(--sunarp-light);
+        }
+
+        .message-sources {
+            margin-top: 10px;
+            padding: 10px;
+            background: var(--sunarp-light);
+            border-radius: 8px;
+            font-size: 0.85em;
+        }
+
+        .source-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 5px 0;
+            color: var(--sunarp-gray);
+        }
+
+        .chat-input {
+            display: flex;
+            padding: 20px;
+            background: var(--sunarp-white);
+            border-top: 1px solid var(--sunarp-light);
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 15px;
+            border: 1px solid var(--sunarp-light);
+            border-radius: 30px;
+            outline: none;
+            font-size: 1em;
+            transition: all 0.3s;
+        }
+
+        .chat-input input:focus {
+            border-color: var(--sunarp-primary);
+            box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.1);
+        }
+
+        .chat-input button {
+            background: var(--sunarp-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            margin-left: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .chat-input button:hover {
+            background: var(--sunarp-secondary);
+            transform: scale(1.05);
+        }
+
+        .admin-panel {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+        }
+
+        .admin-panel h3 {
+            color: var(--sunarp-primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Animación de carga */
+        .loader {
+        margin: 0 auto;
+        width: 60px;
+        height: 30px;
+        text-align: center;
+        font-size: 10px;
+        position: relative;
+        display: none;
+        }
+
+        .loader > div {
+        height: 100%;
+        width: 8px;
+        display: inline-block;
+        margin-left: 2px;
+        animation: delay 0.8s infinite ease-in-out;
+        }
+
+        .loader .bar1 { background-color: #754fa0; }
+        .loader .bar2 { 
+        background-color: #09b7bf;
+        animation-delay: -0.7s;
+        }
+        .loader .bar3 { 
+        background-color: #90d36b;
+        animation-delay: -0.6s;
+        }
+        .loader .bar4 { 
+        background-color: #f2d40d;
+        animation-delay: -0.5s;
+        }
+        .loader .bar5 { 
+        background-color: #fcb12b;
+        animation-delay: -0.4s;
+        }
+        .loader .bar6 { 
+        background-color: #ed1b72;
+        animation-delay: -0.3s;
+        }
+
+        @keyframes delay {
+        0%, 40%, 100% { 
+            transform: scaleY(0.05);
+        }  
+        20% { 
+            transform: scaleY(1.0);
+        }
+        }
+
+        /* Mensaje de carga */
+        .loading-message {
+        display: none;
+        text-align: center;
+        padding: 20px;
+        color: var(--sunarp-gray);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: var(--sunarp-primary);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background: var(--sunarp-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .btn-accent {
+            background: var(--sunarp-accent);
+        }
+
+        .btn-accent:hover {
+            background: #c0392b;
+        }
+
+        .btn-gold {
+            background: var(--sunarp-gold);
+            color: var(--sunarp-dark);
+        }
+
+        .btn-gold:hover {
+            background: #e67e22;
+        }
+
+        .error-box {
+            background: #ffeaea;
+            color: #c0392b;
+            padding: 20px;
+            border-radius: var(--radius);
+            margin-bottom: 20px;
+            border-left: 4px solid #c0392b;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 20px;
+            background: var(--sunarp-light);
+            border-radius: var(--radius);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <h1>
+                    <i class="fas fa-landmark"></i>
+                    RegistroConecta
+                    <span class="bot-badge">
+                        <i class="fas fa-robot"></i> Regi
+                    </span>
+                </h1>
+                <p>Sistema de consulta inteligente para registros públicos - SUNARP</p>
+            </div>
+            <img src="https://www.veredictas.com/img/trabajos/900-675-ADAPTA/067633e02525183b39d7c615aedddbce.jpg" alt="Logo SUNARP" class="sunarp-logo">
+        </div>
+
+        <!-- Error Display -->
+        {% if stats.error %}
+        <div class="error-box">
+            <i class="fas fa-exclamation-triangle fa-2x"></i>
+            <div>
+                <strong>Error del sistema:</strong> {{ stats.error }}
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Welcome Message -->
+        <div class="welcome-message">
+            <i class="fas fa-info-circle"></i> Bienvenido al sistema de consultas SUNARP. 
+            Puedes preguntar sobre predios, registros de propiedad y documentación legal.
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+            <div class="stats-card">
+                <h3><i class="fas fa-database"></i> Base de Datos</h3>
+                <div class="stat-item">
+                    <span>Documentos indexados:</span>
+                    <span class="stat-value">{{ stats.chroma_db.total_documents or 2 }}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Libros procesados:</span>
+                    <span class="stat-value">{{ stats.database.total_books or 2 }}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Total de fragmentos:</span>
+                    <span class="stat-value">{{ stats.database.total_chunks or 825 }}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Estado:</span>
+                    <span class="stat-value" style="background: #27ae60;">{{ stats.status or 'Activo' }}</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-bolt"></i> Acciones Rápidas</h3>
+                <p style="margin-bottom: 20px; color: var(--sunarp-gray);">
+                    Gestiona los documentos y consulta el estado del sistema.
+                </p>
+                <div class="button-group">
+                    <button class="btn" onclick="processPDFs()">
+                        <i class="fas fa-file-import"></i> Procesar PDFs
+                    </button>
+                    <button class="btn btn-gold" onclick="checkStatus()">
+                        <i class="fas fa-chart-bar"></i> Estado
+                    </button>
+                    <button class="btn btn-accent" onclick="clearChat()">
+                        <i class="fas fa-broom"></i> Limpiar Chat
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Interface -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <i class="fas fa-robot pulse"></i>
+                <div>
+                    <h3>Asistente Virtual Regi</h3>
+                    <p>Consultas sobre registros públicos y documentación legal</p>
+                </div>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messages will be inserted here by JavaScript -->
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" id="question-input" placeholder="Escribe tu consulta sobre SUNARP..." autocomplete="off">
+                <button onclick="askQuestion()" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Admin Panel -->
+        <div class="admin-panel">
+            <h3><i class="fas fa-cogs"></i> Panel de Administración</h3>
+            <div class="button-group">
+                <button class="btn" onclick="uploadPDF()">
+                    <i class="fas fa-upload"></i> Subir PDF
+                </button>
+                <button class="btn" onclick="clearCache()">
+                    <i class="fas fa-trash-alt"></i> Limpiar Cache
+                </button>
+                <button class="btn btn-gold" onclick="viewLogs()">
+                    <i class="fas fa-file-alt"></i> Ver Logs
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize with welcome message
+        document.addEventListener('DOMContentLoaded', function() {
+            addMessage('bot', '¡Hola! Soy Regi, tu asistente virtual de SUNARP. ¿En qué puedo ayudarte hoy? Puedes consultar sobre predios, registros de propiedad, documentación legal y más.');
+        });
+
+        async function askQuestion() {
+            const input = document.getElementById('question-input');
+            const button = document.getElementById('send-button');
+            const question = input.value.trim();
+            
+            if (!question) return;
+            
+            // Add user message
+            addMessage('user', question);
+            input.value = '';
+            
+            // Mostrar animación de carga
+            showLoadingAnimation();
+            
+            // Disable button and show loading
+            button.innerHTML = '<div class="loading"></div>';
+            button.disabled = true;
+            
+            try {
+                const response = await fetch('/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: question })
+                });
+                
+                // Ocultar animación de carga antes de procesar
+                hideLoadingAnimation();
+                
+                const data = await response.json();
+                
+                // ✅ CORRECCIÓN: Primero buscar 'message', luego 'answer'
+                if (data.error) {
+                    addMessage('bot', `❌ Error: ${data.error}`);
+                } else if (data.message) {
+                    // PRIMERO: Si la respuesta tiene propiedad 'message'  
+                    addMessage('bot', data.message);
+                    showSources(data.sources || data.data?.sources);
+                } else if (data.answer) {
+                    // SEGUNDO: Si la respuesta tiene propiedad 'answer'
+                    addMessage('bot', data.answer);
+                    showSources(data.sources || data.data?.sources);
+                } else if (data.data && data.data.sources) {
+                    // Si la respuesta está en data.data
+                    addMessage('bot', data.message || 'Respuesta generada');
+                    showSources(data.data.sources);
+                } else {
+                    // Respuesta inesperada - mostrar para debug
+                    addMessage('bot', '❌ Estructura de respuesta no reconocida');
+                    console.error('Respuesta inesperada:', data);
+                }
+                
+            } catch (error) {
+                // Ocultar animación de carga en caso de error
+                hideLoadingAnimation();
+                addMessage('bot', '❌ Error de conexión. Por favor, intenta nuevamente.');
+                console.error('Error:', error);
+            } finally {
+                // Re-enable button
+                button.innerHTML = '<i class="fas fa-paper-plane"></i>';
+                button.disabled = false;
+                input.focus();
+            }
+        }
+
+        // Funciones para la animación de carga
+        function showLoadingAnimation() {
+            const chat = document.getElementById('chat-messages');
+            const loadingDiv = document.createElement('div');
+            loadingDiv.className = 'message bot-message loading-message';
+            loadingDiv.id = 'loading-animation';
+            loadingDiv.innerHTML = `
+                <div class="loader">
+                    <div class="bar1"></div>
+                    <div class="bar2"></div>
+                    <div class="bar3"></div>
+                    <div class="bar4"></div>
+                    <div class="bar5"></div>
+                    <div class="bar6"></div>
+                </div>
+                <p style="margin-top: 10px; font-size: 0.9em;">Regi está generando tu respuesta...</p>
+            `;
+            chat.appendChild(loadingDiv);
+            chat.scrollTop = chat.scrollHeight;
+        }
+
+        function hideLoadingAnimation() {
+            const loadingElement = document.getElementById('loading-animation');
+            if (loadingElement) {
+                loadingElement.remove();
+            }
+        }
+
+
+        // Función auxiliar para mostrar fuentes MEJORADA
+        function showSources(sources) {
+            if (sources && sources.length > 0) {
+                let sourcesHTML = '<div class="message-sources"><strong>📚 Fuentes consultadas:</strong>';
+                sources.forEach(source => {
+                    sourcesHTML += `
+                        <div class="source-item">
+                            <i class="fas fa-file-alt"></i>
+                            ${source.book || 'Desconocido'} - Página ${source.page || 'N/A'}
+                            ${source.similarity ? ` (${(source.similarity * 100).toFixed(1)}% relevante)` : ''}
+                        </div>`;
+                });
+                sourcesHTML += '</div>';
+                
+                // Add sources to the last bot message
+                const messages = document.getElementById('chat-messages');
+                const lastMessage = messages.lastChild;
+                lastMessage.innerHTML += sourcesHTML;
+            }
+        }
+        async function processPDFs() {
+            const button = event.target;
+            const originalText = button.innerHTML;
+            
+            button.innerHTML = '<div class="loading"></div> Procesando...';
+            button.disabled = true;
+            
+            try {
+                const response = await fetch('/process-pdfs', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ strategy: 'balanced' })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    alert('✅ ' + (result.message || 'PDFs procesados correctamente'));
+                    location.reload();
+                } else {
+                    alert('❌ ' + (result.message || 'Error procesando PDFs'));
+                }
+            } catch (error) {
+                alert('❌ Error de conexión al procesar PDFs');
+                console.error('Error:', error);
+            } finally {
+                button.innerHTML = originalText;
+                button.disabled = false;
+            }
+        }
+        
+        async function checkStatus() {
+            try {
+                const response = await fetch('/system-status');
+                const status = await response.json();
+                
+                if (status.success) {
+                    const data = status.data;
+                    let statusMessage = `📊 Estado del Sistema:\n\n`;
+                    statusMessage += `• Documentos: ${data.chroma_db?.total_documents || 0}\n`;
+                    statusMessage += `• Consultas realizadas: ${data.system?.total_queries || 0}\n`;
+                    statusMessage += `• Libros procesados: ${data.system?.books_processed || 0}\n`;
+                    statusMessage += `• Estado: ${data.system?.status || 'Activo'}\n`;
+                    statusMessage += `• Última actividad: ${new Date(data.system?.last_activity || Date.now()).toLocaleString()}`;
+                    
+                    alert(statusMessage);
+                } else {
+                    alert('❌ Error obteniendo estado del sistema');
+                }
+            } catch (error) {
+                alert('❌ Error de conexión al verificar estado');
+            }
+        }
+        
+        function addMessage(sender, text) {
+            const chat = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            messageDiv.textContent = text;
+            chat.appendChild(messageDiv);
+            chat.scrollTop = chat.scrollHeight;
+        }
+        
+        function clearChat() {
+            document.getElementById('chat-messages').innerHTML = '';
+            addMessage('bot', '¡Conversación reiniciada! ¿En qué puedo ayudarte?');
+        }
+        
+        function uploadPDF() {
+            alert('🔧 Función de subida de PDFs - Próximamente');
+            // Implement PDF upload functionality here
+        }
+        
+        async function clearCache() {
+            try {
+                const response = await fetch('/clear-cache', { method: 'POST' });
+                const result = await response.json();
+                alert(result.message || '✅ Cache limpiado correctamente');
+            } catch (error) {
+                alert('❌ Error limpiando cache');
+            }
+        }
+        
+        function viewLogs() {
+            alert('🔧 Visualización de logs - Próximamente');
+            // Implement log viewing functionality here
+        }
+        
+        // Enter key to send message
+        document.getElementById('question-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') askQuestion();
+        });
+        
+        // Auto-focus input
+        document.getElementById('question-input').focus();
+    </script>
+</body>
+</html>

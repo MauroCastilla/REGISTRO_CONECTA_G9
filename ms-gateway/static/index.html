@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegistroConecta - Sistema de Consultas SUNARP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --sunarp-primary: #2C3E50;
+            --sunarp-secondary: #34495E;
+            --sunarp-accent: #E74C3C;
+            --sunarp-gold: #F39C12;
+            --sunarp-light: #ECF0F1;
+            --sunarp-gray: #7F8C8D;
+            --sunarp-dark: #2C3E50;
+            --sunarp-white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            color: var(--sunarp-dark);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: var(--sunarp-primary);
+            color: var(--sunarp-white);
+            padding: 25px;
+            border-radius: var(--radius);
+            margin-bottom: 25px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: var(--sunarp-accent);
+            border-radius: 50%;
+            transform: translate(40%, -40%);
+            opacity: 0.1;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header h1 i {
+            color: var(--sunarp-gold);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .bot-badge {
+            background: var(--sunarp-gold);
+            color: var(--sunarp-dark);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-left: 10px;
+        }
+
+        .sunarp-logo {
+            width: 180px;
+            height: 100px;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: var(--shadow);
+            margin-left: 20px;
+        }
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .sunarp-logo {
+                margin-left: 0;
+                margin-top: 15px;
+            }
+        }
+
+        .card {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--sunarp-accent);
+        }
+
+        .stats-card {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--sunarp-primary);
+        }
+
+        .card h3, .stats-card h3 {
+            color: var(--sunarp-primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.3em;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--sunarp-light);
+        }
+
+        .stat-item:last-child {
+            border-bottom: none;
+        }
+
+        .stat-value {
+            background: var(--sunarp-primary);
+            color: var(--sunarp-white);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .chat-container {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        .chat-header {
+            background: var(--sunarp-secondary);
+            color: var(--sunarp-white);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .chat-header i {
+            font-size: 1.5em;
+            color: var(--sunarp-gold);
+        }
+
+        .chat-messages {
+            height: 400px;
+            overflow-y: auto;
+            padding: 20px;
+            background: #fafbfc;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            max-width: 80%;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .user-message {
+            margin-left: auto;
+            background: var(--sunarp-primary);
+            color: white;
+            padding: 15px;
+            border-radius: 18px 18px 5px 18px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .bot-message {
+            background: var(--sunarp-white);
+            padding: 15px;
+            border-radius: 18px 18px 18px 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid var(--sunarp-light);
+        }
+
+        .message-sources {
+            margin-top: 10px;
+            padding: 10px;
+            background: var(--sunarp-light);
+            border-radius: 8px;
+            font-size: 0.85em;
+        }
+
+        .source-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 5px 0;
+            color: var(--sunarp-gray);
+        }
+
+        .chat-input {
+            display: flex;
+            padding: 20px;
+            background: var(--sunarp-white);
+            border-top: 1px solid var(--sunarp-light);
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 15px;
+            border: 1px solid var(--sunarp-light);
+            border-radius: 30px;
+            outline: none;
+            font-size: 1em;
+            transition: all 0.3s;
+        }
+
+        .chat-input input:focus {
+            border-color: var(--sunarp-primary);
+            box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.1);
+        }
+
+        .chat-input button {
+            background: var(--sunarp-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            margin-left: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .chat-input button:hover {
+            background: var(--sunarp-secondary);
+            transform: scale(1.05);
+        }
+
+        .admin-panel {
+            background: var(--sunarp-white);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+        }
+
+        .admin-panel h3 {
+            color: var(--sunarp-primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Animación de carga */
+        .loader {
+        margin: 0 auto;
+        width: 60px;
+        height: 30px;
+        text-align: center;
+        font-size: 10px;
+        position: relative;
+        display: none;
+        }
+
+        .loader > div {
+        height: 100%;
+        width: 8px;
+        display: inline-block;
+        margin-left: 2px;
+        animation: delay 0.8s infinite ease-in-out;
+        }
+
+        .loader .bar1 { background-color: #754fa0; }
+        .loader .bar2 {
+        background-color: #09b7bf;
+        animation-delay: -0.7s;
+        }
+        .loader .bar3 {
+        background-color: #90d36b;
+        animation-delay: -0.6s;
+        }
+        .loader .bar4 {
+        background-color: #f2d40d;
+        animation-delay: -0.5s;
+        }
+        .loader .bar5 {
+        background-color: #fcb12b;
+        animation-delay: -0.4s;
+        }
+        .loader .bar6 {
+        background-color: #ed1b72;
+        animation-delay: -0.3s;
+        }
+
+        @keyframes delay {
+        0%, 40%, 100% {
+            transform: scaleY(0.05);
+        }
+        20% {
+            transform: scaleY(1.0);
+        }
+        }
+
+        /* Mensaje de carga */
+        .loading-message {
+        display: none;
+        text-align: center;
+        padding: 20px;
+        color: var(--sunarp-gray);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: var(--sunarp-primary);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background: var(--sunarp-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .btn-accent {
+            background: var(--sunarp-accent);
+        }
+
+        .btn-accent:hover {
+            background: #c0392b;
+        }
+
+        .btn-gold {
+            background: var(--sunarp-gold);
+            color: var(--sunarp-dark);
+        }
+
+        .btn-gold:hover {
+            background: #e67e22;
+        }
+
+        .error-box {
+            background: #ffeaea;
+            color: #c0392b;
+            padding: 20px;
+            border-radius: var(--radius);
+            margin-bottom: 20px;
+            border-left: 4px solid #c0392b;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 20px;
+            background: var(--sunarp-light);
+            border-radius: var(--radius);
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <h1>
+                    <i class="fas fa-landmark"></i>
+                    RegistroConecta
+                    <span class="bot-badge">
+                        <i class="fas fa-robot"></i> Regi
+                    </span>
+                </h1>
+                <p>Sistema de consulta inteligente para registros públicos - SUNARP</p>
+            </div>
+            <img src="https://www.veredictas.com/img/trabajos/900-675-ADAPTA/067633e02525183b39d7c615aedddbce.jpg" alt="Logo SUNARP" class="sunarp-logo">
+        </div>
+
+        <!-- Welcome Message -->
+        <div class="welcome-message">
+            <i class="fas fa-info-circle"></i> Bienvenido al sistema de consultas SUNARP.
+            Puedes preguntar sobre predios, registros de propiedad y documentación legal.
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+            <div class="stats-card">
+                <h3><i class="fas fa-database"></i> Base de Datos</h3>
+                <div class="stat-item">
+                    <span>Documentos indexados:</span>
+                    <span class="stat-value" id="stat-documents">—</span>
+                </div>
+                <div class="stat-item">
+                    <span>Libros procesados:</span>
+                    <span class="stat-value" id="stat-books">—</span>
+                </div>
+                <div class="stat-item">
+                    <span>Total de fragmentos:</span>
+                    <span class="stat-value" id="stat-chunks">—</span>
+                </div>
+                <div class="stat-item">
+                    <span>Estado:</span>
+                    <span class="stat-value" id="stat-status" style="background: #27ae60;">—</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-bolt"></i> Acciones Rápidas</h3>
+                <p style="margin-bottom: 20px; color: var(--sunarp-gray);">
+                    Gestiona los documentos y consulta el estado del sistema.
+                </p>
+                <div class="button-group">
+                    <button class="btn" onclick="processPDFs(event)">
+                        <i class="fas fa-file-import"></i> Procesar PDFs
+                    </button>
+                    <button class="btn btn-gold" onclick="checkStatus()">
+                        <i class="fas fa-chart-bar"></i> Estado
+                    </button>
+                    <button class="btn btn-accent" onclick="clearChat()">
+                        <i class="fas fa-broom"></i> Limpiar Chat
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Interface -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <i class="fas fa-robot pulse"></i>
+                <div>
+                    <h3>Asistente Virtual Regi</h3>
+                    <p>Consultas sobre registros públicos y documentación legal</p>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messages will be inserted here by JavaScript -->
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="question-input" placeholder="Escribe tu consulta sobre SUNARP..." autocomplete="off">
+                <button onclick="askQuestion()" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Admin Panel -->
+        <div class="admin-panel">
+            <h3><i class="fas fa-cogs"></i> Panel de Administración</h3>
+            <div class="button-group">
+                <button class="btn" onclick="uploadPDF()">
+                    <i class="fas fa-upload"></i> Subir PDF
+                </button>
+                <button class="btn" onclick="clearCache()">
+                    <i class="fas fa-trash-alt"></i> Limpiar Cache
+                </button>
+                <button class="btn btn-gold" onclick="viewLogs()">
+                    <i class="fas fa-file-alt"></i> Ver Logs
+                </button>
+            </div>
+            <!-- Input oculto para subida de PDF (campo "pdf" → POST /documents → ms-ingesta) -->
+            <input type="file" id="pdf-file-input" accept=".pdf" style="display:none">
+        </div>
+    </div>
+
+    <script>
+        // ───────────────────────────────────────────────────────────────────
+        // Single-origin: el gateway (:8000) sirve esta página Y expone la API.
+        // Por eso todas las rutas son RELATIVAS (sin host:port) → sin CORS y
+        // portable detrás de cualquier proxy.
+        //
+        //   POST   /query/ask          → ms-consulta
+        //   DELETE /query/cache        → ms-consulta
+        //   GET    /metadata/stats     → ms-metadatos
+        //   POST   /documents          → ms-ingesta  (multipart, campo "pdf")
+        //   PUT    /documents/reprocess→ ms-ingesta
+        // ───────────────────────────────────────────────────────────────────
+
+        document.addEventListener('DOMContentLoaded', function() {
+            addMessage('bot', '¡Hola! Soy Regi, tu asistente virtual de SUNARP. ¿En qué puedo ayudarte hoy? Puedes consultar sobre predios, registros de propiedad, documentación legal y más.');
+            loadStats();
+            const fileInput = document.getElementById('pdf-file-input');
+            if (fileInput) fileInput.addEventListener('change', handlePdfSelected);
+        });
+
+        // ── Dashboard: alimenta los contadores desde ms-metadatos ───────────
+        async function loadStats() {
+            try {
+                const response = await fetch('/metadata/stats');
+                const payload = await response.json();
+                if (!payload.success || !payload.data) return;
+
+                const sqlite = payload.data.sqlite || {};
+                const chroma = payload.data.chroma_db || {};
+
+                setStat('stat-documents', chroma.total_documents);
+                setStat('stat-books', sqlite.total_books);
+                setStat('stat-chunks', sqlite.total_chunks);
+
+                const statusEl = document.getElementById('stat-status');
+                if (statusEl) {
+                    const ok = chroma.status === 'active';
+                    statusEl.textContent = ok ? 'Activo' : 'Degradado';
+                    statusEl.style.background = ok ? '#27ae60' : '#e67e22';
+                }
+            } catch (error) {
+                console.error('No se pudieron cargar las estadísticas:', error);
+                // Se dejan los placeholders "—"; el chat sigue funcionando.
+            }
+        }
+
+        function setStat(id, value) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = (value !== undefined && value !== null) ? value : 0;
+        }
+
+        async function askQuestion() {
+            const input = document.getElementById('question-input');
+            const button = document.getElementById('send-button');
+            const question = input.value.trim();
+
+            if (!question) return;
+
+            addMessage('user', question);
+            input.value = '';
+
+            showLoadingAnimation();
+
+            button.innerHTML = '<div class="loading"></div>';
+            button.disabled = true;
+
+            try {
+                const response = await fetch('/query/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: question, use_cache: true })
+                });
+
+                hideLoadingAnimation();
+
+                const data = await response.json();
+
+                // El contrato de ms-consulta (rag_system.ask_question) puede traer
+                // 'message' o 'answer' + 'sources'. Se maneja de forma defensiva.
+                if (data.error) {
+                    addMessage('bot', `❌ Error: ${data.error}`);
+                } else if (data.message) {
+                    addMessage('bot', data.message);
+                    showSources(data.sources || data.data?.sources);
+                } else if (data.answer) {
+                    addMessage('bot', data.answer);
+                    showSources(data.sources || data.data?.sources);
+                } else if (data.data && data.data.sources) {
+                    addMessage('bot', data.message || 'Respuesta generada');
+                    showSources(data.data.sources);
+                } else {
+                    addMessage('bot', '❌ Estructura de respuesta no reconocida');
+                    console.error('Respuesta inesperada:', data);
+                }
+
+            } catch (error) {
+                hideLoadingAnimation();
+                addMessage('bot', '❌ Error de conexión. Por favor, intenta nuevamente.');
+                console.error('Error:', error);
+            } finally {
+                button.innerHTML = '<i class="fas fa-paper-plane"></i>';
+                button.disabled = false;
+                input.focus();
+            }
+        }
+
+        // Funciones para la animación de carga
+        function showLoadingAnimation() {
+            const chat = document.getElementById('chat-messages');
+            const loadingDiv = document.createElement('div');
+            loadingDiv.className = 'message bot-message loading-message';
+            loadingDiv.id = 'loading-animation';
+            loadingDiv.innerHTML = `
+                <div class="loader">
+                    <div class="bar1"></div>
+                    <div class="bar2"></div>
+                    <div class="bar3"></div>
+                    <div class="bar4"></div>
+                    <div class="bar5"></div>
+                    <div class="bar6"></div>
+                </div>
+                <p style="margin-top: 10px; font-size: 0.9em;">Regi está generando tu respuesta...</p>
+            `;
+            chat.appendChild(loadingDiv);
+            chat.scrollTop = chat.scrollHeight;
+        }
+
+        function hideLoadingAnimation() {
+            const loadingElement = document.getElementById('loading-animation');
+            if (loadingElement) {
+                loadingElement.remove();
+            }
+        }
+
+        // Función auxiliar para mostrar fuentes
+        function showSources(sources) {
+            if (sources && sources.length > 0) {
+                let sourcesHTML = '<div class="message-sources"><strong>📚 Fuentes consultadas:</strong>';
+                sources.forEach(source => {
+                    sourcesHTML += `
+                        <div class="source-item">
+                            <i class="fas fa-file-alt"></i>
+                            ${source.book || 'Desconocido'} - Página ${source.page || 'N/A'}
+                            ${source.similarity ? ` (${(source.similarity * 100).toFixed(1)}% relevante)` : ''}
+                        </div>`;
+                });
+                sourcesHTML += '</div>';
+
+                const messages = document.getElementById('chat-messages');
+                const lastMessage = messages.lastChild;
+                lastMessage.innerHTML += sourcesHTML;
+            }
+        }
+
+        // ── Reprocesar todos los PDFs → ms-ingesta (PUT /documents/reprocess) ──
+        async function processPDFs(evt) {
+            const button = evt.currentTarget;
+            const originalText = button.innerHTML;
+
+            button.innerHTML = '<div class="loading"></div> Procesando...';
+            button.disabled = true;
+
+            try {
+                const response = await fetch('/documents/reprocess', { method: 'PUT' });
+                const result = await response.json();
+
+                if (result.success) {
+                    const detalle = (result.processed !== undefined)
+                        ? ` (${result.processed} OK, ${result.failed} con error)`
+                        : '';
+                    alert('✅ ' + (result.message || 'PDFs procesados correctamente') + detalle);
+                    loadStats();
+                } else {
+                    alert('❌ ' + (result.message || 'Error procesando PDFs'));
+                }
+            } catch (error) {
+                alert('❌ Error de conexión al procesar PDFs');
+                console.error('Error:', error);
+            } finally {
+                button.innerHTML = originalText;
+                button.disabled = false;
+            }
+        }
+
+        // ── Estado del sistema → ms-metadatos (GET /metadata/stats) ───────────
+        async function checkStatus() {
+            try {
+                const response = await fetch('/metadata/stats');
+                const payload = await response.json();
+
+                if (payload.success && payload.data) {
+                    const sqlite = payload.data.sqlite || {};
+                    const chroma = payload.data.chroma_db || {};
+                    let statusMessage = `📊 Estado del Sistema:\n\n`;
+                    statusMessage += `• Documentos indexados: ${chroma.total_documents ?? 0}\n`;
+                    statusMessage += `• Libros procesados: ${sqlite.total_books ?? 0}\n`;
+                    statusMessage += `• Total de fragmentos: ${sqlite.total_chunks ?? 0}\n`;
+                    statusMessage += `• Páginas totales: ${sqlite.total_pages ?? 0}\n`;
+                    statusMessage += `• Estado ChromaDB: ${chroma.status || 'desconocido'}`;
+                    alert(statusMessage);
+                } else {
+                    alert('❌ Error obteniendo estado del sistema');
+                }
+            } catch (error) {
+                alert('❌ Error de conexión al verificar estado');
+            }
+        }
+
+        function addMessage(sender, text) {
+            const chat = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            messageDiv.textContent = text;
+            chat.appendChild(messageDiv);
+            chat.scrollTop = chat.scrollHeight;
+        }
+
+        function clearChat() {
+            document.getElementById('chat-messages').innerHTML = '';
+            addMessage('bot', '¡Conversación reiniciada! ¿En qué puedo ayudarte?');
+        }
+
+        // ── Subir un PDF → ms-ingesta (POST /documents, multipart campo "pdf") ─
+        function uploadPDF() {
+            document.getElementById('pdf-file-input').click();
+        }
+
+        async function handlePdfSelected(evt) {
+            const file = evt.target.files[0];
+            if (!file) return;
+
+            if (!file.name.toLowerCase().endsWith('.pdf')) {
+                alert('❌ El archivo debe ser un PDF (.pdf)');
+                evt.target.value = '';
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('pdf', file);   // campo esperado por ms-ingesta
+
+            addMessage('bot', `📤 Subiendo "${file.name}"... esto puede tardar unos segundos.`);
+
+            try {
+                // Sin header Content-Type: el navegador fija el boundary multipart.
+                const response = await fetch('/documents', { method: 'POST', body: formData });
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    addMessage('bot', `✅ ${result.message || 'PDF procesado'} (${result.chunks_processed ?? '?'} fragmentos).`);
+                    loadStats();
+                } else {
+                    addMessage('bot', `❌ ${result.message || 'No se pudo procesar el PDF'}`);
+                }
+            } catch (error) {
+                addMessage('bot', '❌ Error de conexión al subir el PDF.');
+                console.error('Error:', error);
+            } finally {
+                evt.target.value = '';
+            }
+        }
+
+        // ── Limpiar caché → ms-consulta (DELETE /query/cache) ─────────────────
+        async function clearCache() {
+            try {
+                const response = await fetch('/query/cache', { method: 'DELETE' });
+                const result = await response.json();
+                alert(result.message || '✅ Cache limpiado correctamente');
+            } catch (error) {
+                alert('❌ Error limpiando cache');
+            }
+        }
+
+        function viewLogs() {
+            alert('🔧 Visualización de logs - Próximamente');
+        }
+
+        // Enter key to send message
+        document.getElementById('question-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') askQuestion();
+        });
+
+        // Auto-focus input
+        document.getElementById('question-input').focus();
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+# docker-compose.override.yml — Desarrollo local
+#
+# Cargado AUTOMÁTICAMENTE por Docker Compose junto con docker-compose.yml.
+# Activa hot-reload en todos los servicios Python y Node.js:
+#   - Python: uvicorn --reload (reinicia al cambiar cualquier .py)
+#   - Node:   node --watch     (Node 20+, sin dependencias extra)
+#
+# Los volúmenes montan el código fuente local directamente en el contenedor,
+# por lo que los cambios se reflejan sin necesidad de reconstruir la imagen.
+#
+# Uso:
+#   docker compose up --build          # desarrollo (este archivo se aplica solo)
+#   docker compose -f docker-compose.yml up --build  # producción (lo ignora)
+
+services:
+
+  # ── API Gateway ────────────────────────────────────────────────────────────
+  # WORKDIR en el contenedor: /app  (main.py en /app/main.py)
+  ms-gateway:
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    volumes:
+      - ./ms-gateway/main.py:/app/main.py
+      - ./ms-gateway/static:/app/static
+
+  # ── MS1 — Ingesta ──────────────────────────────────────────────────────────
+  # WORKDIR en el contenedor: /app/ms-ingesta
+  # --reload-dir vigila cambios en ms-ingesta/ y en src/
+  ms-ingesta:
+    command: >
+      uvicorn main:app --host 0.0.0.0 --port 8001
+      --reload
+      --reload-dir /app/ms-ingesta
+      --reload-dir /app/src
+    volumes:
+      - ./ms-ingesta:/app/ms-ingesta
+      - ./config.py:/app/config.py
+
+  # ── MS2 — Consulta RAG ─────────────────────────────────────────────────────
+  # WORKDIR en el contenedor: /app/ms-consulta
+  ms-consulta:
+    command: >
+      uvicorn main:app --host 0.0.0.0 --port 8002
+      --reload
+      --reload-dir /app/ms-consulta
+      --reload-dir /app/src
+    volumes:
+      - ./ms-consulta:/app/ms-consulta
+      - ./config.py:/app/config.py
+
+  # ── MS3 — Metadatos ────────────────────────────────────────────────────────
+  # WORKDIR en el contenedor: /app/ms-metadatos
+  ms-metadatos:
+    command: >
+      uvicorn main:app --host 0.0.0.0 --port 8003
+      --reload
+      --reload-dir /app/ms-metadatos
+      --reload-dir /app/src
+    volumes:
+      - ./ms-metadatos:/app/ms-metadatos
+      - ./config.py:/app/config.py
+
+  # ── MS-Estudiantes — Node.js ───────────────────────────────────────────────
+  # node --watch: file watcher nativo de Node 20, no requiere nodemon instalado
+  ms-estudiantes:
+    command: node --watch src/index.js
+    volumes:
+      - ./student-api/src:/app/src
